@@ -47,7 +47,7 @@ lines = [l.split("|", 1) for l in (ROOT/"tools/narration_per_clip.txt").read_tex
 ids = [i for i, _ in lines]
 for n, (cid, text) in enumerate(lines):
     last_in_scene = n + 1 < len(ids) and ids[n + 1][:3] != cid[:3]
-    room = 10 - 0.35 - (0.9 if last_in_scene else 0.45)     # leave space for the scene cross-dissolve
+    room = 10 - 0.2 - (0.85 if last_in_scene else 0.3)     # leave space for the scene cross-dissolve
     mp3 = TMP / f"{cid}.mp3"; raw = TMP / f"{cid}_raw.wav"; fin = TMP / f"{cid}.wav"
     if not mp3.exists() or mp3.stat().st_size == 0:
         tts(text, CLONE, SPEED, mp3)

@@ -38,7 +38,7 @@ for k, sc in enumerate(sorted(scenes)):
     t = starts[k]
     for c in scenes[sc]:
         inputs += ["-i", str(VO / f"{c.stem}.wav")]
-        ms = int((t + 0.35) * 1000)
+        ms = int((t + 0.2) * 1000)
         f.append(f"[{idx}:a]atempo={NAR_SPEED},adelay={ms}|{ms}[n{idx}]"); nar.append(f"[n{idx}]"); idx += 1
         t += dur(c)
 f.append("".join(nar) + f"amix=inputs={len(nar)}:normalize=0,loudnorm=I=-16:TP=-1.5,asplit=2[nar][key]")
