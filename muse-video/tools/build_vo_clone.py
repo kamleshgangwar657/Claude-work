@@ -48,9 +48,9 @@ scene_files = []
 for si, text in enumerate(moments, 1):
     mp3 = TMP / f"s{si:02d}.mp3"; raw = TMP / f"s{si:02d}_raw.wav"; fin = TMP / f"s{si:02d}.wav"
     if not mp3.exists() or mp3.stat().st_size == 0:
-        tts(text, CLONE, 0.85, mp3)
+        tts(text, CLONE, 0.935, mp3)   # 0.85 x 1.10 (user asked 1.10x)
     run("ffmpeg","-y","-i",str(mp3),"-af",f"silenceremove=start_periods=1:start_threshold=-50dB,{FX}","-ar","44100","-ac","2",str(raw))
-    d = dur(raw); room = wins[si-1] - 0.5; tempo = min(max(1.0, d/room), 1.2)
+    d = dur(raw); room = wins[si-1] - 1.0; tempo = min(max(1.0, d/room), 1.2)
     run("ffmpeg","-y","-i",str(raw),"-af",f"atempo={tempo:.3f}",str(fin))
     print(f"scene {si}: {d:.1f}s -> tempo {tempo:.2f} -> {d/tempo:.1f}s (window {wins[si-1]}s)", flush=True)
     scene_files.append(fin)
