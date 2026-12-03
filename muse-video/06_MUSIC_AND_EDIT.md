@@ -157,4 +157,4 @@ Ultimate divine climax, Indian mythology epic score, powerful damaru and taiko 1
 7. Scene badalne par (S01→S02, S03→S04 wagairah) chhota cross-dissolve ya white flash transition lagao.
 8. Shuruaat mein apna title card ya logo jodo (script mein jaan-boojh kar nahi hai), phir 1080p mein export karo.
 
-Mera banaya rough cut `final/rough_cut.mp4` mein hai: saari 33 clips jodi hui hain (5:30), narration aur music abhi nahi hai. Purani v1 clips `clips_v1/` mein hain.
+Mera banaya rough cut `final/rough_cut.mp4` mein hai (saari 33 clips, 5:30). `final/rough_cut_with_voiceover.mp4` mein free Hindi TTS (edge-tts) se bana narrator + dialogue voiceover juda hai (`audio/voiceover_hindi.mp3`, script: `tools/build_vo.py`). Ye temporary voice hai; final video ke liye ElevenLabs (Shardul K) ki voice lagao. Music abhi nahi hai.
