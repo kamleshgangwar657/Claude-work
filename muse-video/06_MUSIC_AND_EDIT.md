@@ -158,3 +158,13 @@ Ultimate divine climax, Indian mythology epic score, powerful damaru and taiko 1
 8. Shuruaat mein apna title card ya logo jodo (script mein jaan-boojh kar nahi hai), phir 1080p mein export karo.
 
 Mera banaya rough cut `final/rough_cut.mp4` mein hai (saari 33 clips, 5:30, bina aawaz ke voiceover). `final/rough_cut_elevenlabs_voiceover.mp4` mein ElevenLabs voiceover juda hai (OpenSpeaker API se): narrator **Shardul K – Hindu Mythology Storyteller**, Jalandhara = Jeet (Bollywood Villain), Mahadev = Pavan M (Grand Hindu Mythology), Nandi = Rakshit, Asura doot = Raqib, Lakshmi = Pratyasha M, Parvati = Riya Rao, Vrinda = Nitya. Sirf voiceover: `audio/voiceover_elevenlabs.mp3` (script: `tools/build_vo_eleven.py`). Free TTS wala purana version: `audio/voiceover_hindi.mp3`. Music abhi nahi hai.
+
+**Final (narrator only + colour grading):** `final/final_graded_narrator.mp4`. Is video mein koi character dialogue nahi hai, sirf narrator hai. Narration aapke sample (`sample_voiceover_1.mp3`) se clone ki gayi aawaz mein hai (OpenSpeaker voice clone, speed 0.85, script `tools/script_narration_only.txt`, audio `audio/voiceover_narrator_only.mp3`).
+
+Colour grading aur lighting ke liye `tools/color_grade_filter.txt` ka ffmpeg filter use hua:
+- highlights par soft glow (bloom), aur shadows thode khole gaye;
+- halka S-curve contrast, saturation +12%;
+- shadows mein teal tone, highlights mein garam golden tone;
+- sharpening aur halka vignette.
+
+Clips ki apni aawaz 18% par hai. Music abhi nahi hai.

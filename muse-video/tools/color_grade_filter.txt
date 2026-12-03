@@ -1,0 +1,1 @@
+split[a][b];[b]curves=master='0/0 0.55/0 1/1',gblur=sigma=16[glow];[a][glow]blend=all_mode=screen:all_opacity=0.25,curves=master='0/0.025 0.25/0.27 0.5/0.54 0.8/0.84 1/0.985',eq=contrast=1.07:saturation=1.12:gamma=1.04,colorbalance=rs=-0.02:bs=0.04:rm=0.03:gm=0.01:bm=-0.02:rh=0.05:gh=0.025:bh=-0.03,unsharp=5:5:0.5,vignette=angle=PI/7
