@@ -172,32 +172,58 @@ CLIPS = [
 ]
 
 
-def message(clip_id, uploads, shots, has_last):
-    parts = []
+GLOBAL_STYLE = ("Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and "
+    "ornaments, realistic skin textures, supernatural fire and energy simulations, physically accurate water, smoke and dust, "
+    "volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly "
+    "detailed 4K visuals, smooth cinematic camera movement. Skin colors: only SHIVA, VISHNU and JALANDHARA have blue skin; "
+    "every other character has natural human skin. No gore or blood, no prayer flags, no modern objects. Maintain consistent "
+    "character designs, environments, and visual continuity throughout all shots.")
+
+RESTRICT = ("Generate visuals only. Do not generate narration, voiceover, spoken dialogue, chanting, lyrics, subtitles, captions, "
+    "written words, or title cards. Do not attempt to reproduce any narration visually as text. The shots must communicate the "
+    "scene entirely through cinematic imagery, character actions, environmental movement, lighting, and visual storytelling. "
+    "Characters may move their lips when shouting or speaking, but no audible words. No additional characters with "
+    "identifiable designs unless required by the described army formations. Never show the three-panel reference sheet layout.")
+
+
+def message(clip_id, uploads, shots, has_last, scene=None, part=None, nparts=None):
+    from shots_v2 import SCENE_TITLES, SHOTS
+    shots = SHOTS[clip_id]
+    title = SCENE_TITLES[scene]
+    L = [f"SCENE {scene} \u2014 {title} (CLIP {part} OF {nparts})",
+         f"TOTAL SHOTS: {len(shots)}",
+         "DURATION: 10 seconds (about 1.4 seconds per shot)",
+         "FORMAT: Cinematic 16:9, photorealistic Indian mythology, premium Hollywood-level VFX.", "",
+         f"Generate exactly {len(shots)} cinematic shots in one continuous 10-second video, in the order given below.", ""]
     for i, n in enumerate(uploads, 1):
-        parts.append(f"Image {i} = {n} {KIND.get(n, 'character')} reference sheet")
-    head = ", ".join(parts) + " (design references only, never show the three-panel sheet layout)."
+        L.append(f"image{i} : {n}" + ("" if KIND.get(n, "character") == "character" else f" ({KIND[n]})"))
     if has_last:
         k = len(uploads) + 1
-        head += (f" Image {k} = the LAST FRAME of the previous clip: this new video must START EXACTLY from Image {k} "
-                 "and continue smoothly from it with the same lighting and color grade.")
+        L.append(f"image{k} : LAST FRAME OF THE PREVIOUS CLIP (SHOT 1 must start exactly from this frame)")
+    L += ["", "GLOBAL VISUAL STYLE:", GLOBAL_STYLE, "", "CHARACTER CONSISTENCY:"]
     looks = [LOOK[n] for n in uploads if n in LOOK]
-    body = [head, "",
-            "Create ONE 10-second, 16:9, cinematic live-action video. No text, no subtitles, no music, no voice, no dialogue audio.",
-            ""]
-    times = ["0-3s", "3-7s", "7-10s"]
-    for i, s in enumerate(shots):
-        body.append(f"SHOT {i+1} ({times[i]}): {s}")
-    if looks:
-        body += ["", "Character looks: " + " | ".join(looks) + "."]
-    body += ["", STYLE]
-    return "\n".join(body)
+    for i, n in enumerate(uploads, 1):
+        if n in LOOK:
+            L.append(f"{LOOK[n]}. Match image{i} exactly in every shot.")
+        else:
+            L.append(f"{n}: match image{i} exactly ({KIND.get(n, 'character')} design).")
+    L.append("")
+    for i, (t, p) in enumerate(shots, 1):
+        L += [f"SHOT {i} \u2014 {t}", p, ""]
+    L += ["AUDIO AND GENERATION RESTRICTIONS:", RESTRICT, "", "CONTINUITY REQUIREMENTS:"]
+    cont = ["Keep every character's face, skin color, costume, ornaments and weapons identical to the reference images in all shots."]
+    if has_last:
+        cont.insert(0, f"SHOT 1 begins exactly from image{len(uploads)+1} with the same framing, lighting and color grade, then continues smoothly.")
+    cont.append(f"The final shot must end on a clean, stable frame so the next clip can start from it.")
+    L += cont + ["", "FINAL OUTPUT:",
+                 f"One 10-second cinematic 16:9 video containing all {len(shots)} shots in order, visuals only, no text on screen."]
+    return "\n".join(L)
 
 
 def main():
     out_dir = Path(sys.argv[1]) if len(sys.argv) > 1 else None
     md = ["# Muse.ai Clip Prompts: Lord Shiva vs Jalandhara", "",
-          "33 clips × 10 sec = 5:30. Har clip ke liye: (1) list ki reference sheets usi order mein upload karo, "
+          "33 clips × 10 sec = 5:30. Har prompt video ke Prompt 4 (Tab 3) ke output format mein hai: 20 sec = 15 shots, isliye 10 sec = 7 shots. Har clip ke liye: (1) list ki reference sheets usi order mein upload karo, "
           "(2) S01_C1 ko chhod kar har clip ke saath **pichhli clip ka last frame sabse aakhir mein** upload karo, "
           "(3) neeche wala poora message paste karke bhejo, (4) clip download karke naam `Sxx_Cy.mp4` rakho.", "",
           "Last frame nikalna: `ffmpeg -sseof -0.2 -i S01_C1.mp4 -frames:v 1 -update 1 S01_C1_last.png` "
@@ -206,7 +232,9 @@ def main():
     manifest = []
     for cid, scene, uploads, shots in CLIPS:
         has_last = prev is not None
-        msg = message(cid, uploads, shots, has_last)
+        part = sum(1 for c in CLIPS[:CLIPS.index((cid, scene, uploads, shots))+1] if c[1] == scene)
+        nparts = sum(1 for c in CLIPS if c[1] == scene)
+        msg = message(cid, uploads, shots, has_last, scene, part, nparts)
         files = list(uploads) + ([f"{prev}_last.png"] if has_last else [])
         manifest.append({"id": cid, "scene": scene, "files": files})
         md += [f"## {cid} (Scene {scene})", "",
