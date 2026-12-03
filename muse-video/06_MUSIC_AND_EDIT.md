@@ -157,14 +157,15 @@ Ultimate divine climax, Indian mythology epic score, powerful damaru and taiko 1
 7. Scene badalne par (S01→S02, S03→S04 wagairah) chhota cross-dissolve ya white flash transition lagao.
 8. Shuruaat mein apna title card ya logo jodo (script mein jaan-boojh kar nahi hai), phir 1080p mein export karo.
 
-Mera banaya rough cut `final/rough_cut.mp4` mein hai (saari 33 clips, 5:30, bina aawaz ke voiceover). `final/rough_cut_elevenlabs_voiceover.mp4` mein ElevenLabs voiceover juda hai (OpenSpeaker API se): narrator **Shardul K – Hindu Mythology Storyteller**, Jalandhara = Jeet (Bollywood Villain), Mahadev = Pavan M (Grand Hindu Mythology), Nandi = Rakshit, Asura doot = Raqib, Lakshmi = Pratyasha M, Parvati = Riya Rao, Vrinda = Nitya. Sirf voiceover: `audio/voiceover_elevenlabs.mp3` (script: `tools/build_vo_eleven.py`). Free TTS wala purana version: `audio/voiceover_hindi.mp3`. Music abhi nahi hai.
+## Final video: `final/final_video.mp4` (5:21)
 
-**Final (narrator only + colour grading):** `final/final_graded_narrator.mp4`. Is video mein koi character dialogue nahi hai, sirf narrator hai. Narration aapke sample (`sample_voiceover_1.mp3`) se clone ki gayi aawaz mein hai (OpenSpeaker voice clone, speed 0.85, script `tools/script_narration_only.txt`, audio `audio/voiceover_narrator_only.mp3`).
+- **Narration:** sirf narrator, koi character dialogue nahi. Aawaz aapke sample se clone ki gayi hai (OpenSpeaker), speed 1.10x. Har 10 sec ki clip ki apni line hai (`tools/narration_per_clip.txt`), jo usi clip ke drishya ko bataati hai aur usi clip ke shuru se bolti hai.
+- **Music:** har scene ke liye scene ki situation par likha gaya alag AI music hai (Suno via OpenSpeaker; prompts `tools/music_scenes.json`, tracks `audio/bgm_scenes/`). Music halki aawaz mein peeche chalta hai, narrator bolte waqt aur dheema ho jaata hai (ducking), aur scene badalne par crossfade hota hai.
+- **Editing:**
+  - scene badalne par 0.6 sec ka cross-dissolve;
+  - shuruaat mein 0.8 sec ka fade-in aur aakhir mein 1.8 sec ka fade-out;
+  - lighting neutral hai: koi colour tint nahi, sirf andhere hisson mein roshni badhayi hai (`tools/lighting_filter.txt`);
+  - clips ki apni aawaz 14% par hai.
+- **Banane ke scripts:** `tools/build_vo_clips.py`, `tools/make_music.py`, `tools/final_edit.py`.
 
-Colour grading aur lighting ke liye `tools/color_grade_filter.txt` ka ffmpeg filter use hua:
-- highlights par soft glow (bloom), aur shadows thode khole gaye;
-- halka S-curve contrast, saturation +12%;
-- shadows mein teal tone, highlights mein garam golden tone;
-- sharpening aur halka vignette.
-
-Clips ki apni aawaz 18% par hai. Music abhi nahi hai.
+Purana rough cut (bina narration aur music): `final/rough_cut.mp4`.
