@@ -5,7 +5,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 VO = Path(sys.argv[1])   # dir with s01.wav..s16.wav (processed narrator lines from build_vo_clone.py)
 OUT = ROOT / "final" / "final_video.mp4"
-XF = 0.6; FADE_IN = 0.8; FADE_OUT = 1.8; CLIP_VOL = 0.18
+NAR_SPEED = 1.10; XF = 0.6; FADE_IN = 0.8; FADE_OUT = 1.8; CLIP_VOL = 0.18
 LIGHT = (ROOT / "tools/lighting_filter.txt").read_text().strip()
 def dur(f): return float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",str(f)]))
 clips = sorted((ROOT/"clips").glob("S*_C*.mp4"))
@@ -37,7 +37,7 @@ nar = []
 for k in range(len(starts)):
     inputs += ["-i", str(VO / f"s{k+1:02d}.wav")]
     ms = int((starts[k] + (0.5 if k == 0 else 0.4)) * 1000)
-    f.append(f"[{idx}:a]adelay={ms}|{ms}[n{k}]"); nar.append(f"[n{k}]"); idx += 1
+    f.append(f"[{idx}:a]atempo={NAR_SPEED},adelay={ms}|{ms}[n{k}]"); nar.append(f"[n{k}]"); idx += 1
 f.append("".join(nar) + f"amix=inputs={len(nar)}:normalize=0,loudnorm=I=-16:TP=-1.5[nar]")
 f.append(f"[bg][nar]amix=inputs=2:normalize=0,afade=t=in:d={FADE_IN},afade=t=out:st={total-FADE_OUT:.3f}:d={FADE_OUT},alimiter=limit=0.95[aout]")
 cmd = ["ffmpeg","-nostdin","-loglevel","error","-y",*inputs,"-filter_complex",";".join(f),"-map","[vout]","-map","[aout]",
