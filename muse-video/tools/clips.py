@@ -61,15 +61,15 @@ CLIPS = [
         "SHIVA's face softens with compassion; he gathers the blazing fire into a swirling fireball in his right palm.",
         "He turns and hurls the fireball far into the sky; it streaks over the clouds like a comet.",
         "Wide shot of GANGA SAGAR OCEAN, where golden river water meets the deep blue sea under storm clouds: the fireball plunges into the waves and a huge column of steam and golden light erupts."]),
-    ("S04_C1", 4, ["INFANT JALANDHARA", "GANGA SAGAR OCEAN"], [
+    ("S04_C1", 4, ["GANGA SAGAR OCEAN"], [
         "The golden glow sinks beneath the waves of GANGA SAGAR OCEAN; underwater, the light swirls and takes the shape of a child.",
         "A rolling wave rises and gently carries INFANT JALANDHARA to the surface, sitting in a cradle of white foam, glowing softly.",
         "Close-up: the baby cries loudly with tiny clenched fists; the storm calms and a ray of sunlight falls on him."]),
-    ("S04_C2", 4, ["BRAHMA", "INFANT JALANDHARA", "GANGA SAGAR OCEAN"], [
+    ("S04_C2", 4, ["BRAHMA", "GANGA SAGAR OCEAN"], [
         "BRAHMA descends from golden clouds and kneels on the calm water, lifting INFANT JALANDHARA in his arms.",
         "The baby grabs Brahma's long white beard with both hands and pulls hard.",
         "Close-up: tears roll from Brahma's eyes, he smiles kindly, and a tear falls onto the baby's glowing forehead."]),
-    ("S05_C1", 5, ["BRAHMA", "INFANT JALANDHARA", "JALANDHARA"], [
+    ("S05_C1", 5, ["BRAHMA", "JALANDHARA"], [
         "BRAHMA raises his right hand in blessing over INFANT JALANDHARA; golden light flows from his palm into the baby.",
         "Extreme close-up: the baby's sea-green eyes glow brightly.",
         "Match cut: the glowing eyes become the eyes of adult JALANDHARA opening, then the camera pulls back to reveal his proud face and crown."]),

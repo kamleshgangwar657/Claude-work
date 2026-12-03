@@ -354,7 +354,7 @@ One 10-second cinematic 16:9 video containing all 7 shots in order, visuals only
 
 ## S04_C1 (Scene 4)
 
-**Upload:** `INFANT JALANDHARA.png`, `GANGA SAGAR OCEAN.png`, `S03_C2_last.png`
+**Upload:** `GANGA SAGAR OCEAN.png`, `S03_C2_last.png`
 
 ```
 SCENE 4 — SON OF THE OCEAN (CLIP 1 OF 2)
@@ -364,16 +364,14 @@ FORMAT: Cinematic 16:9, photorealistic Indian mythology, premium Hollywood-level
 
 Generate exactly 7 cinematic shots in one continuous 10-second video, in the order given below.
 
-image1 : INFANT JALANDHARA
-image2 : GANGA SAGAR OCEAN (location)
-image3 : LAST FRAME OF THE PREVIOUS CLIP (SHOT 1 must start exactly from this frame)
+image1 : GANGA SAGAR OCEAN (location)
+image2 : LAST FRAME OF THE PREVIOUS CLIP (SHOT 1 must start exactly from this frame)
 
 GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and energy simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only SHIVA, VISHNU and JALANDHARA have blue skin; every other character has natural human skin. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-INFANT JALANDHARA: chubby baby boy, sea-green eyes, glowing gold dot on the forehead, wet curly black hair, sea-blue silk cloth, soft blue-gold divine glow. Match image1 exactly in every shot.
-GANGA SAGAR OCEAN: match image2 exactly (location design).
+GANGA SAGAR OCEAN: match image1 exactly (location design).
 
 SHOT 1 — THE GLOW SINKS
 The golden light sinks beneath the waves of GANGA SAGAR OCEAN, the steam column slowly dissipating over the water.
@@ -381,20 +379,76 @@ The golden light sinks beneath the waves of GANGA SAGAR OCEAN, the steam column 
 SHOT 2 — UNDERWATER LIGHT
 Underwater shot: the golden glow swirls in the deep blue water, surrounded by rising bubbles and rays of light.
 
-SHOT 3 — THE SHAPE OF A CHILD
-The swirling light slowly gathers and takes the shape of a small curled-up child, glowing softly blue-gold.
+SHOT 3 — THE DIVINE ORB FORMS
+The swirling light gathers into a perfectly round blue-gold divine orb of energy, pulsing slowly like a heartbeat.
 
 SHOT 4 — THE RISING WAVE
-Above water, a smooth rolling wave rises gently in the stormy ocean, carrying a bright light in its crest.
+Above water, a smooth rolling wave rises gently in the stormy ocean, carrying the glowing orb in its crest.
 
 SHOT 5 — CRADLE OF FOAM
-The wave lowers and reveals INFANT JALANDHARA sitting in a cradle of white sea foam, glowing softly, wet curly black hair.
+The wave lowers and reveals the radiant blue-gold orb resting in a cradle of white sea foam, sea-green sparks circling it.
 
-SHOT 6 — THE FIRST CRY
-Close-up: the baby cries loudly with tiny clenched fists, his sea-green eyes squeezed shut, the gold dot on his forehead shining.
+SHOT 6 — THE ROAR OF THE ORB
+Close-up: the orb flares brightly and sends a powerful ripple across the water, the waves trembling around it.
 
 SHOT 7 — THE STORM CALMS
-Wide shot: the storm clouds part, the sea grows calm, and a single ray of sunlight falls on the glowing infant floating on the water.
+Wide shot: the storm clouds part, the sea grows calm, and a single ray of sunlight falls on the glowing orb floating on the water.
+
+AUDIO AND GENERATION RESTRICTIONS:
+Generate visuals only. Do not generate narration, voiceover, spoken dialogue, chanting, lyrics, subtitles, captions, written words, or title cards. Do not attempt to reproduce any narration visually as text. The shots must communicate the scene entirely through cinematic imagery, character actions, environmental movement, lighting, and visual storytelling. Characters may move their lips when shouting or speaking, but no audible words. No additional characters with identifiable designs unless required by the described army formations. Never show the three-panel reference sheet layout.
+
+CONTINUITY REQUIREMENTS:
+SHOT 1 begins exactly from image2 with the same framing, lighting and color grade, then continues smoothly.
+Keep every character's face, skin color, costume, ornaments and weapons identical to the reference images in all shots.
+The final shot must end on a clean, stable frame so the next clip can start from it.
+
+FINAL OUTPUT:
+One 10-second cinematic 16:9 video containing all 7 shots in order, visuals only, no text on screen.
+```
+
+## S04_C2 (Scene 4)
+
+**Upload:** `BRAHMA.png`, `GANGA SAGAR OCEAN.png`, `S04_C1_last.png`
+
+```
+SCENE 4 — SON OF THE OCEAN (CLIP 2 OF 2)
+TOTAL SHOTS: 7
+DURATION: 10 seconds (about 1.4 seconds per shot)
+FORMAT: Cinematic 16:9, photorealistic Indian mythology, premium Hollywood-level VFX.
+
+Generate exactly 7 cinematic shots in one continuous 10-second video, in the order given below.
+
+image1 : BRAHMA
+image2 : GANGA SAGAR OCEAN (location)
+image3 : LAST FRAME OF THE PREVIOUS CLIP (SHOT 1 must start exactly from this frame)
+
+GLOBAL VISUAL STYLE:
+Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and energy simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only SHIVA, VISHNU and JALANDHARA have blue skin; every other character has natural human skin. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
+
+CHARACTER CONSISTENCY:
+BRAHMA: elderly creator god with three visible bearded faces, gold crowns, white and red silk, four arms holding the Vedas, lotus, rosary and kamandalu. Match image1 exactly in every shot.
+GANGA SAGAR OCEAN: match image2 exactly (location design).
+
+SHOT 1 — THE CREATOR DESCENDS
+BRAHMA descends slowly from glowing golden clouds above GANGA SAGAR OCEAN, his white and red silk flowing, lotus light around him.
+
+SHOT 2 — ON THE WATER
+BRAHMA kneels on the calm water surface, ripples spreading from his knees, and reaches out toward the floating blue-gold orb.
+
+SHOT 3 — LIFTING THE ORB
+Medium shot: BRAHMA lifts the radiant blue-gold orb in his cupped hands, smiling warmly, its light glowing on his bearded faces.
+
+SHOT 4 — THE TENDRILS
+Close-up: glowing blue-gold tendrils of energy reach out from the orb and wrap around Brahma's long white beard.
+
+SHOT 5 — THE PULL
+The energy tendrils pull the beard hard with surprising strength; Brahma winces, his head pulled downward.
+
+SHOT 6 — TEARS FLOW
+Close-up of BRAHMA's face: tears roll from his eyes, yet he smiles kindly at the mighty divine energy.
+
+SHOT 7 — A TEAR ON THE LIGHT
+Macro shot: a single tear falls from Brahma's face onto the glowing orb and sparkles like a jewel as it is absorbed.
 
 AUDIO AND GENERATION RESTRICTIONS:
 Generate visuals only. Do not generate narration, voiceover, spoken dialogue, chanting, lyrics, subtitles, captions, written words, or title cards. Do not attempt to reproduce any narration visually as text. The shots must communicate the scene entirely through cinematic imagery, character actions, environmental movement, lighting, and visual storytelling. Characters may move their lips when shouting or speaking, but no audible words. No additional characters with identifiable designs unless required by the described army formations. Never show the three-panel reference sheet layout.
@@ -408,67 +462,9 @@ FINAL OUTPUT:
 One 10-second cinematic 16:9 video containing all 7 shots in order, visuals only, no text on screen.
 ```
 
-## S04_C2 (Scene 4)
-
-**Upload:** `BRAHMA.png`, `INFANT JALANDHARA.png`, `GANGA SAGAR OCEAN.png`, `S04_C1_last.png`
-
-```
-SCENE 4 — SON OF THE OCEAN (CLIP 2 OF 2)
-TOTAL SHOTS: 7
-DURATION: 10 seconds (about 1.4 seconds per shot)
-FORMAT: Cinematic 16:9, photorealistic Indian mythology, premium Hollywood-level VFX.
-
-Generate exactly 7 cinematic shots in one continuous 10-second video, in the order given below.
-
-image1 : BRAHMA
-image2 : INFANT JALANDHARA
-image3 : GANGA SAGAR OCEAN (location)
-image4 : LAST FRAME OF THE PREVIOUS CLIP (SHOT 1 must start exactly from this frame)
-
-GLOBAL VISUAL STYLE:
-Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and energy simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only SHIVA, VISHNU and JALANDHARA have blue skin; every other character has natural human skin. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
-
-CHARACTER CONSISTENCY:
-BRAHMA: elderly creator god with three visible bearded faces, gold crowns, white and red silk, four arms holding the Vedas, lotus, rosary and kamandalu. Match image1 exactly in every shot.
-INFANT JALANDHARA: chubby baby boy, sea-green eyes, glowing gold dot on the forehead, wet curly black hair, sea-blue silk cloth, soft blue-gold divine glow. Match image2 exactly in every shot.
-GANGA SAGAR OCEAN: match image3 exactly (location design).
-
-SHOT 1 — THE CREATOR DESCENDS
-BRAHMA descends slowly from glowing golden clouds above GANGA SAGAR OCEAN, his white and red silk flowing, lotus light around him.
-
-SHOT 2 — ON THE WATER
-BRAHMA kneels on the calm water surface, ripples spreading from his knees, and reaches out toward the floating infant.
-
-SHOT 3 — LIFTING THE CHILD
-Medium shot: BRAHMA lifts INFANT JALANDHARA in his arms, smiling warmly, the baby's blue-gold glow lighting his bearded faces.
-
-SHOT 4 — THE TINY GRIP
-Close-up: the baby grabs Brahma's long white beard with both tiny hands.
-
-SHOT 5 — THE PULL
-The baby pulls the beard hard with surprising strength; Brahma winces, his head pulled downward.
-
-SHOT 6 — TEARS FLOW
-Close-up of BRAHMA's face: tears roll from his eyes, yet he smiles kindly at the mighty child.
-
-SHOT 7 — A TEAR ON THE FOREHEAD
-Macro shot: a single tear falls from Brahma's face onto the baby's glowing forehead and sparkles like a jewel.
-
-AUDIO AND GENERATION RESTRICTIONS:
-Generate visuals only. Do not generate narration, voiceover, spoken dialogue, chanting, lyrics, subtitles, captions, written words, or title cards. Do not attempt to reproduce any narration visually as text. The shots must communicate the scene entirely through cinematic imagery, character actions, environmental movement, lighting, and visual storytelling. Characters may move their lips when shouting or speaking, but no audible words. No additional characters with identifiable designs unless required by the described army formations. Never show the three-panel reference sheet layout.
-
-CONTINUITY REQUIREMENTS:
-SHOT 1 begins exactly from image4 with the same framing, lighting and color grade, then continues smoothly.
-Keep every character's face, skin color, costume, ornaments and weapons identical to the reference images in all shots.
-The final shot must end on a clean, stable frame so the next clip can start from it.
-
-FINAL OUTPUT:
-One 10-second cinematic 16:9 video containing all 7 shots in order, visuals only, no text on screen.
-```
-
 ## S05_C1 (Scene 5)
 
-**Upload:** `BRAHMA.png`, `INFANT JALANDHARA.png`, `JALANDHARA.png`, `S04_C2_last.png`
+**Upload:** `BRAHMA.png`, `JALANDHARA.png`, `S04_C2_last.png`
 
 ```
 SCENE 5 — THE BLESSING AND THE INVISIBLE SHIELD (CLIP 1 OF 2)
@@ -479,29 +475,27 @@ FORMAT: Cinematic 16:9, photorealistic Indian mythology, premium Hollywood-level
 Generate exactly 7 cinematic shots in one continuous 10-second video, in the order given below.
 
 image1 : BRAHMA
-image2 : INFANT JALANDHARA
-image3 : JALANDHARA
-image4 : LAST FRAME OF THE PREVIOUS CLIP (SHOT 1 must start exactly from this frame)
+image2 : JALANDHARA
+image3 : LAST FRAME OF THE PREVIOUS CLIP (SHOT 1 must start exactly from this frame)
 
 GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and energy simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only SHIVA, VISHNU and JALANDHARA have blue skin; every other character has natural human skin. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
 BRAHMA: elderly creator god with three visible bearded faces, gold crowns, white and red silk, four arms holding the Vedas, lotus, rosary and kamandalu. Match image1 exactly in every shot.
-INFANT JALANDHARA: chubby baby boy, sea-green eyes, glowing gold dot on the forehead, wet curly black hair, sea-blue silk cloth, soft blue-gold divine glow. Match image2 exactly in every shot.
-JALANDHARA: deep blue-gray skin, short black beard, tall spiked dark-gold crown with a central sapphire, dark-gold sea-wave armor, crimson cape and dhoti, huge dark-gold mace. Match image3 exactly in every shot.
+JALANDHARA: deep blue-gray skin, short black beard, tall spiked dark-gold crown with a central sapphire, dark-gold sea-wave armor, crimson cape and dhoti, huge dark-gold mace. Match image2 exactly in every shot.
 
 SHOT 1 — THE BLESSING
-BRAHMA raises his right hand in blessing over INFANT JALANDHARA, golden light flowing from his palm into the baby.
+BRAHMA raises his right hand in blessing over the floating blue-gold orb, golden light flowing from his palm into it.
 
 SHOT 2 — DIVINE LIGHT
-Close-up of the infant bathed in golden light, tiny symbols of light circling around him like a protective halo.
+Close-up of the orb bathed in golden light, tiny symbols of light circling around it like a protective halo.
 
-SHOT 3 — THE EYES GLOW
-Extreme close-up: the baby's sea-green eyes open and glow brightly with power.
+SHOT 3 — TWO GLOWING EYES
+Extreme close-up: inside the orb, two sea-green points of light open and glow brightly like eyes.
 
 SHOT 4 — MATCH CUT
-Match cut from the glowing infant eyes to the glowing eyes of adult JALANDHARA opening in a dark fire-lit hall.
+Match cut from the two sea-green lights to the glowing eyes of adult JALANDHARA opening in a dark fire-lit hall.
 
 SHOT 5 — THE GROWN EMPEROR
 Slow pull-back revealing JALANDHARA's proud bearded face, deep blue-gray skin and tall spiked dark-gold crown with a central sapphire.
@@ -516,7 +510,7 @@ AUDIO AND GENERATION RESTRICTIONS:
 Generate visuals only. Do not generate narration, voiceover, spoken dialogue, chanting, lyrics, subtitles, captions, written words, or title cards. Do not attempt to reproduce any narration visually as text. The shots must communicate the scene entirely through cinematic imagery, character actions, environmental movement, lighting, and visual storytelling. Characters may move their lips when shouting or speaking, but no audible words. No additional characters with identifiable designs unless required by the described army formations. Never show the three-panel reference sheet layout.
 
 CONTINUITY REQUIREMENTS:
-SHOT 1 begins exactly from image4 with the same framing, lighting and color grade, then continues smoothly.
+SHOT 1 begins exactly from image3 with the same framing, lighting and color grade, then continues smoothly.
 Keep every character's face, skin color, costume, ornaments and weapons identical to the reference images in all shots.
 The final shot must end on a clean, stable frame so the next clip can start from it.
 
