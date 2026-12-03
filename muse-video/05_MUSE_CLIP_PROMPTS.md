@@ -429,26 +429,26 @@ CHARACTER CONSISTENCY:
 BRAHMA: elderly creator god with three visible bearded faces, gold crowns, white and red silk, four arms holding the Vedas, lotus, rosary and kamandalu. Match image1 exactly in every shot.
 GANGA SAGAR OCEAN: match image2 exactly (location design).
 
-SHOT 1 — THE CREATOR DESCENDS
-BRAHMA descends slowly from glowing golden clouds above GANGA SAGAR OCEAN, his white and red silk flowing, lotus light around him.
+SHOT 1 — THE ORB TAKES FORM
+Continue from the glowing blue-gold orb floating on the calm sea: it brightens and gently reshapes into a small luminous divine child-shaped figure made entirely of swirling blue-gold light and sea water, a translucent spirit of light, sitting in white foam.
 
-SHOT 2 — ON THE WATER
-BRAHMA kneels on the calm water surface, ripples spreading from his knees, and reaches out toward the floating blue-gold orb.
+SHOT 2 — THE CREATOR DESCENDS
+BRAHMA descends slowly from glowing golden clouds above GANGA SAGAR OCEAN, his white and red silk flowing, lotus light around him, looking down at the glowing child of light.
 
-SHOT 3 — LIFTING THE ORB
-Medium shot: BRAHMA lifts the radiant blue-gold orb in his cupped hands, smiling warmly, its light glowing on his bearded faces.
+SHOT 3 — ON THE WATER
+BRAHMA kneels on the calm water surface, ripples spreading, and reaches out with both hands toward the small luminous child-shaped light figure.
 
-SHOT 4 — THE TENDRILS
-Close-up: glowing blue-gold tendrils of energy reach out from the orb and wrap around Brahma's long white beard.
+SHOT 4 — LIFTING THE CHILD OF LIGHT
+Medium shot: BRAHMA lifts the small child-shaped figure of blue-gold light into his arms, smiling warmly, its glow lighting his bearded faces.
 
-SHOT 5 — THE PULL
-The energy tendrils pull the beard hard with surprising strength; Brahma winces, his head pulled downward.
+SHOT 5 — THE TINY GRIP
+Close-up: two small hands made of glowing light grab Brahma's long white beard.
 
-SHOT 6 — TEARS FLOW
-Close-up of BRAHMA's face: tears roll from his eyes, yet he smiles kindly at the mighty divine energy.
+SHOT 6 — THE PULL
+The glowing light hands pull the beard hard with surprising strength; Brahma winces, his head pulled downward.
 
-SHOT 7 — A TEAR ON THE LIGHT
-Macro shot: a single tear falls from Brahma's face onto the glowing orb and sparkles like a jewel as it is absorbed.
+SHOT 7 — TEARS FLOW
+Close-up of BRAHMA's face: tears roll from his eyes, yet he smiles kindly at the mighty child of light in his arms.
 
 AUDIO AND GENERATION RESTRICTIONS:
 Generate visuals only. Do not generate narration, voiceover, spoken dialogue, chanting, lyrics, subtitles, captions, written words, or title cards. Do not attempt to reproduce any narration visually as text. The shots must communicate the scene entirely through cinematic imagery, character actions, environmental movement, lighting, and visual storytelling. Characters may move their lips when shouting or speaking, but no audible words. No additional characters with identifiable designs unless required by the described army formations. Never show the three-panel reference sheet layout.
@@ -486,16 +486,16 @@ BRAHMA: elderly creator god with three visible bearded faces, gold crowns, white
 JALANDHARA: deep blue-gray skin, short black beard, tall spiked dark-gold crown with a central sapphire, dark-gold sea-wave armor, crimson cape and dhoti, huge dark-gold mace. Match image2 exactly in every shot.
 
 SHOT 1 — THE BLESSING
-BRAHMA raises his right hand in blessing over the floating blue-gold orb, golden light flowing from his palm into it.
+BRAHMA raises his right hand in blessing over the small luminous child-shaped figure of blue-gold light in his arms, golden light flowing from his palm into it.
 
 SHOT 2 — DIVINE LIGHT
-Close-up of the orb bathed in golden light, tiny symbols of light circling around it like a protective halo.
+Close-up of the child of light bathed in golden light, tiny symbols of light circling around it like a protective halo.
 
-SHOT 3 — TWO GLOWING EYES
-Extreme close-up: inside the orb, two sea-green points of light open and glow brightly like eyes.
+SHOT 3 — THE EYES GLOW
+Extreme close-up: two sea-green eyes open in the glowing light-face of the child and shine brightly with power.
 
 SHOT 4 — MATCH CUT
-Match cut from the two sea-green lights to the glowing eyes of adult JALANDHARA opening in a dark fire-lit hall.
+Match cut from the glowing sea-green eyes to the glowing eyes of adult JALANDHARA opening in a dark fire-lit hall.
 
 SHOT 5 — THE GROWN EMPEROR
 Slow pull-back revealing JALANDHARA's proud bearded face, deep blue-gray skin and tall spiked dark-gold crown with a central sapphire.
