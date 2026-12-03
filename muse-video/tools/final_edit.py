@@ -3,7 +3,7 @@ fade in/out, narrator-only voiceover aligned to each scene's new start time, Sun
 import subprocess, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
-VO = Path(sys.argv[1])   # dir with s01.wav..s16.wav (processed narrator lines from build_vo_clone.py)
+VO = Path(sys.argv[1])   # dir with S01_C1.wav.. (per-clip narrator lines from build_vo_clips.py)
 OUT = ROOT / "final" / "final_video.mp4"
 NAR_SPEED = 1.0; XF = 0.6; FADE_IN = 0.8; FADE_OUT = 1.8; CLIP_VOL = 0.14
 LIGHT = (ROOT / "tools/lighting_filter.txt").read_text().strip()
@@ -32,30 +32,30 @@ for k, s in enumerate(sorted(scenes)[1:], 1):
     starts.append(off); cur_v, cur_a = f"[xv{s}]", f"[xa{s}]"; total = off + scene_len[k]
 f.append(f"{cur_v}{LIGHT},fade=t=in:d={FADE_IN},fade=t=out:st={total-FADE_OUT:.3f}:d={FADE_OUT},format=yuv420p[vout]")
 f.append(f"{cur_a}volume={CLIP_VOL}[bg]")
-# narration per scene
+# narration: one line per clip (tools/narration_per_clip.txt), placed at the start of its own clip
 nar = []
-for k in range(len(starts)):
-    inputs += ["-i", str(VO / f"s{k+1:02d}.wav")]
-    ms = int((starts[k] + (0.5 if k == 0 else 0.4)) * 1000)
-    f.append(f"[{idx}:a]atempo={NAR_SPEED},adelay={ms}|{ms}[n{k}]"); nar.append(f"[n{k}]"); idx += 1
+for k, sc in enumerate(sorted(scenes)):
+    t = starts[k]
+    for c in scenes[sc]:
+        inputs += ["-i", str(VO / f"{c.stem}.wav")]
+        ms = int((t + 0.35) * 1000)
+        f.append(f"[{idx}:a]atempo={NAR_SPEED},adelay={ms}|{ms}[n{idx}]"); nar.append(f"[n{idx}]"); idx += 1
+        t += dur(c)
 f.append("".join(nar) + f"amix=inputs={len(nar)}:normalize=0,loudnorm=I=-16:TP=-1.5,asplit=2[nar][key]")
-# background music (Suno, audio/bgm): BGM n covers scenes BGM_SCENES[n]; crossfade 1.5s between tracks
-BGM_SCENES = {1: (1, 1), 2: (2, 3), 3: (4, 5), 4: (6, 7), 5: (8, 9), 6: (10, 10), 7: (11, 12), 8: (13, 14), 9: (15, 16)}
-MUS_VOL, XM, SKIP = 0.55, 1.5, 2.0
+# background music: one Suno track per scene (tools/music_scenes.json), low volume, crossfaded, ducked under narration
+MUS_VOL, XM, SKIP = 0.30, 1.5, 2.5
 mus = []
-for n, (a, b) in BGM_SCENES.items():
-    st = 0.0 if a == 1 else starts[a - 1] - XM / 2
-    en = total if b == len(starts) else starts[b] + XF + XM / 2
-    d = en - st
-    inputs += ["-i", str(ROOT / f"audio/bgm/BGM{n}.mp3")]
-    ms = int(st * 1000)
-    fin = 0.4 if a == 1 else XM
+sc_list = sorted(scenes)
+for k, sc in enumerate(sc_list):
+    st = 0.0 if k == 0 else starts[k] - XM / 2
+    en = total if k == len(sc_list) - 1 else starts[k + 1] + XF + XM / 2
+    d = en - st; ms = int(st * 1000); fin = 0.4 if k == 0 else XM
+    inputs += ["-i", str(ROOT / f"audio/bgm_scenes/S{sc:02d}.mp3")]
     f.append(f"[{idx}:a]aresample=44100,aformat=channel_layouts=stereo,atrim=start={SKIP}:duration={d:.3f},asetpts=PTS-STARTPTS,"
-             f"afade=t=in:d={fin},afade=t=out:st={d - XM:.3f}:d={XM},adelay={ms}|{ms}[m{n}]")
-    mus.append(f"[m{n}]"); idx += 1
+             f"afade=t=in:d={fin},afade=t=out:st={d - XM:.3f}:d={XM},adelay={ms}|{ms}[m{idx}]")
+    mus.append(f"[m{idx}]"); idx += 1
 f.append("".join(mus) + f"amix=inputs={len(mus)}:normalize=0,volume={MUS_VOL}[mraw]")
-# duck music while narrator speaks
-f.append("[mraw][key]sidechaincompress=threshold=0.02:ratio=6:attack=40:release=600[musd]")
+f.append("[mraw][key]sidechaincompress=threshold=0.02:ratio=5:attack=40:release=600[musd]")
 f.append(f"[bg][musd][nar]amix=inputs=3:normalize=0,afade=t=in:d={FADE_IN},afade=t=out:st={total-FADE_OUT:.3f}:d={FADE_OUT},alimiter=limit=0.95[aout]")
 cmd = ["ffmpeg","-nostdin","-loglevel","error","-y",*inputs,"-filter_complex",";".join(f),"-map","[vout]","-map","[aout]",
        "-t",f"{total:.3f}","-c:v","libx264","-preset","medium","-b:v","2100k","-maxrate","2800k","-bufsize","5600k",
