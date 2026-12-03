@@ -15,7 +15,7 @@ for c in json.load(open('$D/msgs/manifest.json')): print(c['id']+'|'+'|'.join(c[
   done
   echo "=== $id $(date +%T)" >> $D/batch.log
   for try in 1 2; do
-    $D/genclip.sh $id $D/msgs/$id.txt "${args[@]}" >> $D/batch.log 2>&1 < /dev/null
+    "$(dirname "$0")/genclip.sh" $id $D/msgs/$id.txt "${args[@]}" >> $D/batch.log 2>&1 < /dev/null
     [ -f $D/clips/$id.mp4 ] && break
     echo "retry $id" >> $D/batch.log
   done
