@@ -27,7 +27,7 @@ Epic live-action Hindu mythology, photorealistic divine characters, intricate tr
 
 CHARACTER CONSISTENCY:
 SUDARSHAN CHAKRA: golden discus with many fine spokes, serrated sun-ray teeth on the rim, lotus engraving and red gems, ringed with orange-gold fire. Match image1 exactly in every shot.
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image2 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image2 exactly in every shot.
 DWARKA GATE: match image3 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -88,7 +88,7 @@ Epic live-action Hindu mythology, photorealistic divine characters, intricate tr
 
 CHARACTER CONSISTENCY:
 SUDARSHAN CHAKRA: golden discus with many fine spokes, serrated sun-ray teeth on the rim, lotus engraving and red gems, ringed with orange-gold fire. Match image1 exactly in every shot.
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image2 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image2 exactly in every shot.
 DWARKA GATE: match image3 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -149,7 +149,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image1 exactly in every shot.
 SUDARSHAN CHAKRA: golden discus with many fine spokes, serrated sun-ray teeth on the rim, lotus engraving and red gems, ringed with orange-gold fire. Match image2 exactly in every shot.
 DWARKA GATE: match image3 exactly (location design).
 
@@ -211,7 +211,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image1 exactly in every shot.
 SUDARSHAN CHAKRA: golden discus with many fine spokes, serrated sun-ray teeth on the rim, lotus engraving and red gems, ringed with orange-gold fire. Match image2 exactly in every shot.
 DWARKA GATE: match image3 exactly (location design).
 
@@ -275,7 +275,7 @@ Epic live-action Hindu mythology, photorealistic divine characters, intricate tr
 
 CHARACTER CONSISTENCY:
 KRISHNA: soft sky-blue skin, gold crown with ONE upright peacock feather in front, yellow silk pitambar, long vaijayanti flower garland, golden-banded flute at the waist, gentle smile. Match image1 exactly in every shot.
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image2 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image2 exactly in every shot.
 SATYABHAMA: natural wheat-toned human skin, deep red Banarasi silk saree with heavy gold zari, VERY heavy diamond-gold-pearl jewelry, large gold nath, maang tikka, braid with golden flowers. Match image3 exactly in every shot.
 SUDARSHAN CHAKRA: golden discus with many fine spokes, serrated sun-ray teeth on the rim, lotus engraving and red gems, ringed with orange-gold fire. Match image4 exactly in every shot.
 
@@ -806,7 +806,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image1 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image1 exactly in every shot.
 SATYABHAMA: natural wheat-toned human skin, deep red Banarasi silk saree with heavy gold zari, VERY heavy diamond-gold-pearl jewelry, large gold nath, maang tikka, braid with golden flowers. Match image2 exactly in every shot.
 SUDARSHAN CHAKRA: golden discus with many fine spokes, serrated sun-ray teeth on the rim, lotus engraving and red gems, ringed with orange-gold fire. Match image3 exactly in every shot.
 DWARKA RAJSABHA: match image4 exactly (location design).
@@ -870,7 +870,7 @@ Epic live-action Hindu mythology, photorealistic divine characters, intricate tr
 
 CHARACTER CONSISTENCY:
 KRISHNA: soft sky-blue skin, gold crown with ONE upright peacock feather in front, yellow silk pitambar, long vaijayanti flower garland, golden-banded flute at the waist, gentle smile. Match image1 exactly in every shot.
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image2 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image2 exactly in every shot.
 DWARKA RAJSABHA: match image3 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -932,7 +932,7 @@ Epic live-action Hindu mythology, photorealistic divine characters, intricate tr
 
 CHARACTER CONSISTENCY:
 KRISHNA: soft sky-blue skin, gold crown with ONE upright peacock feather in front, yellow silk pitambar, long vaijayanti flower garland, golden-banded flute at the waist, gentle smile. Match image1 exactly in every shot.
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image2 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image2 exactly in every shot.
 DWARKA RAJSABHA: match image3 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -992,7 +992,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image1 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image1 exactly in every shot.
 SWARGA: match image2 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -1053,7 +1053,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image1 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image1 exactly in every shot.
 KRISHNA: soft sky-blue skin, gold crown with ONE upright peacock feather in front, yellow silk pitambar, long vaijayanti flower garland, golden-banded flute at the waist, gentle smile. Match image2 exactly in every shot.
 DWARKA RAJSABHA: match image3 exactly (location design).
 
@@ -1114,7 +1114,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image1 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image1 exactly in every shot.
 DWARKA RAJSABHA: match image2 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -1175,7 +1175,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image1 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image1 exactly in every shot.
 KRISHNA: soft sky-blue skin, gold crown with ONE upright peacock feather in front, yellow silk pitambar, long vaijayanti flower garland, golden-banded flute at the waist, gentle smile. Match image2 exactly in every shot.
 DWARKA RAJSABHA: match image3 exactly (location design).
 
@@ -1236,7 +1236,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image1 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image1 exactly in every shot.
 DWARKA RAJSABHA: match image2 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -1296,7 +1296,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image1 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image1 exactly in every shot.
 DWARKA RAJSABHA: match image2 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -1579,7 +1579,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image1 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image1 exactly in every shot.
 
 SCENE CONTEXT (what this 10-second clip must show):
 GARUDA sees his mother Vinata carrying heavy water pots as a servant while serpents mock her; his eyes fill with anger and sorrow.
@@ -1637,7 +1637,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image1 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image1 exactly in every shot.
 
 SCENE CONTEXT (what this 10-second clip must show):
 Garuda faces the giant serpents; they laugh and point to the sky where a golden AMRIT KALASH glows, guarded by gods and ringed by walls of fire.
@@ -1697,7 +1697,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image1 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image1 exactly in every shot.
 DEVA ARMY: soldiers in white-gold armor with sun emblems, gold helmets with white plumes, round gold sun shields and spears. Match image2 exactly in every shot.
 SWARGA: match image3 exactly (location design).
 
@@ -1758,7 +1758,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image1 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image1 exactly in every shot.
 SWARGA: match image2 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -1819,7 +1819,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image1 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image1 exactly in every shot.
 INDRA: natural fair golden-wheat HUMAN skin (NOT blue), short brown beard, ornate gold crown with a diamond, white-gold armor with lightning engravings, royal blue sash; holds ONLY the short golden VAJRA, never a trident. Match image2 exactly in every shot.
 VAJRA: match image3 exactly (prop design).
 
@@ -1880,7 +1880,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image1 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image1 exactly in every shot.
 VISHNU: four arms, deep sky-blue skin, tall gold kirita crown, yellow pitambara, flower garland. Match image2 exactly in every shot.
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -2063,7 +2063,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image1 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image1 exactly in every shot.
 SATYABHAMA: natural wheat-toned human skin, deep red Banarasi silk saree with heavy gold zari, VERY heavy diamond-gold-pearl jewelry, large gold nath, maang tikka, braid with golden flowers. Match image2 exactly in every shot.
 DWARKA RAJSABHA: match image3 exactly (location design).
 
@@ -2477,7 +2477,7 @@ Epic live-action Hindu mythology, photorealistic divine characters, intricate tr
 CHARACTER CONSISTENCY:
 KRISHNA: soft sky-blue skin, gold crown with ONE upright peacock feather in front, yellow silk pitambar, long vaijayanti flower garland, golden-banded flute at the waist, gentle smile. Match image1 exactly in every shot.
 SATYABHAMA: natural wheat-toned human skin, deep red Banarasi silk saree with heavy gold zari, VERY heavy diamond-gold-pearl jewelry, large gold nath, maang tikka, braid with golden flowers. Match image2 exactly in every shot.
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image3 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image3 exactly in every shot.
 
 SCENE CONTEXT (what this 10-second clip must show):
 KRISHNA rides out on GARUDA, and SATYABHAMA sits beside him holding a golden bow, determined; they soar into the sky.
@@ -2540,7 +2540,7 @@ Epic live-action Hindu mythology, photorealistic divine characters, intricate tr
 CHARACTER CONSISTENCY:
 KRISHNA: soft sky-blue skin, gold crown with ONE upright peacock feather in front, yellow silk pitambar, long vaijayanti flower garland, golden-banded flute at the waist, gentle smile. Match image1 exactly in every shot.
 SATYABHAMA: natural wheat-toned human skin, deep red Banarasi silk saree with heavy gold zari, VERY heavy diamond-gold-pearl jewelry, large gold nath, maang tikka, braid with golden flowers. Match image2 exactly in every shot.
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image3 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image3 exactly in every shot.
 ASURA ARMY: huge warriors in dark iron and blood-red spiked armor, horned helmets, black war paint, spiked maces and shields. Match image4 exactly in every shot.
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -3088,7 +3088,7 @@ Epic live-action Hindu mythology, photorealistic divine characters, intricate tr
 CHARACTER CONSISTENCY:
 SUDARSHAN CHAKRA: golden discus with many fine spokes, serrated sun-ray teeth on the rim, lotus engraving and red gems, ringed with orange-gold fire. Match image1 exactly in every shot.
 KRISHNA: soft sky-blue skin, gold crown with ONE upright peacock feather in front, yellow silk pitambar, long vaijayanti flower garland, golden-banded flute at the waist, gentle smile. Match image2 exactly in every shot.
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image3 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image3 exactly in every shot.
 SATYABHAMA: natural wheat-toned human skin, deep red Banarasi silk saree with heavy gold zari, VERY heavy diamond-gold-pearl jewelry, large gold nath, maang tikka, braid with golden flowers. Match image4 exactly in every shot.
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -3881,7 +3881,7 @@ Epic live-action Hindu mythology, photorealistic divine characters, intricate tr
 
 CHARACTER CONSISTENCY:
 KRISHNA: soft sky-blue skin, gold crown with ONE upright peacock feather in front, yellow silk pitambar, long vaijayanti flower garland, golden-banded flute at the waist, gentle smile. Match image1 exactly in every shot.
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image2 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image2 exactly in every shot.
 SATYABHAMA: natural wheat-toned human skin, deep red Banarasi silk saree with heavy gold zari, VERY heavy diamond-gold-pearl jewelry, large gold nath, maang tikka, braid with golden flowers. Match image3 exactly in every shot.
 SUDARSHAN CHAKRA: golden discus with many fine spokes, serrated sun-ray teeth on the rim, lotus engraving and red gems, ringed with orange-gold fire. Match image4 exactly in every shot.
 
@@ -4122,7 +4122,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image1 exactly in every shot.
 DWARKA RAJSABHA: match image2 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -4184,7 +4184,7 @@ Epic live-action Hindu mythology, photorealistic divine characters, intricate tr
 
 CHARACTER CONSISTENCY:
 KRISHNA: soft sky-blue skin, gold crown with ONE upright peacock feather in front, yellow silk pitambar, long vaijayanti flower garland, golden-banded flute at the waist, gentle smile. Match image1 exactly in every shot.
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image2 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image2 exactly in every shot.
 DWARKA RAJSABHA: match image3 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -4246,7 +4246,7 @@ Epic live-action Hindu mythology, photorealistic divine characters, intricate tr
 
 CHARACTER CONSISTENCY:
 KRISHNA: soft sky-blue skin, gold crown with ONE upright peacock feather in front, yellow silk pitambar, long vaijayanti flower garland, golden-banded flute at the waist, gentle smile. Match image1 exactly in every shot.
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image2 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image2 exactly in every shot.
 DWARKA RAJSABHA: match image3 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -4308,7 +4308,7 @@ Epic live-action Hindu mythology, photorealistic divine characters, intricate tr
 
 CHARACTER CONSISTENCY:
 KRISHNA: soft sky-blue skin, gold crown with ONE upright peacock feather in front, yellow silk pitambar, long vaijayanti flower garland, golden-banded flute at the waist, gentle smile. Match image1 exactly in every shot.
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image2 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image2 exactly in every shot.
 DWARKA RAJSABHA: match image3 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -4368,7 +4368,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image1 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image1 exactly in every shot.
 DWARKA CITY: match image2 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -4428,7 +4428,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image1 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image1 exactly in every shot.
 DWARKA CITY: match image2 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -4488,7 +4488,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image1 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image1 exactly in every shot.
 GANDHAMADAN PARVAT: match image2 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -4548,7 +4548,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image1 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image1 exactly in every shot.
 GANDHAMADAN PARVAT: match image2 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -4724,7 +4724,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image1 exactly in every shot.
 GANDHAMADAN PARVAT: match image2 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -4784,7 +4784,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image1 exactly in every shot.
 GANDHAMADAN PARVAT: match image2 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -4845,8 +4845,8 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image1 exactly in every shot.
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image2 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image2 exactly in every shot.
 GANDHAMADAN PARVAT: match image3 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -4880,6 +4880,7 @@ Generate visuals only. Do not generate narration, voiceover, spoken dialogue, ch
 CONTINUITY REQUIREMENTS:
 SHOT 1 begins exactly from image4 with the same framing, lighting and color grade, then continues smoothly.
 Keep every character's face, skin color, costume, ornaments and weapons identical to the reference images in all shots.
+HANUMAN and GARUDA are two completely separate beings and must never blend: HANUMAN = monkey face, tail, no wings; GARUDA = eagle head with beak, wings, no tail.
 The final shot must end on a clean, stable frame so the next clip can start from it.
 
 FINAL OUTPUT:
@@ -4907,8 +4908,8 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image1 exactly in every shot.
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image2 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image2 exactly in every shot.
 GANDHAMADAN PARVAT: match image3 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -4942,6 +4943,7 @@ Generate visuals only. Do not generate narration, voiceover, spoken dialogue, ch
 CONTINUITY REQUIREMENTS:
 SHOT 1 begins exactly from image4 with the same framing, lighting and color grade, then continues smoothly.
 Keep every character's face, skin color, costume, ornaments and weapons identical to the reference images in all shots.
+HANUMAN and GARUDA are two completely separate beings and must never blend: HANUMAN = monkey face, tail, no wings; GARUDA = eagle head with beak, wings, no tail.
 The final shot must end on a clean, stable frame so the next clip can start from it.
 
 FINAL OUTPUT:
@@ -4968,7 +4970,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image1 exactly in every shot.
 GANDHAMADAN PARVAT: match image2 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -5029,8 +5031,8 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image1 exactly in every shot.
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image2 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image1 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image2 exactly in every shot.
 GANDHAMADAN PARVAT: match image3 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -5064,6 +5066,7 @@ Generate visuals only. Do not generate narration, voiceover, spoken dialogue, ch
 CONTINUITY REQUIREMENTS:
 SHOT 1 begins exactly from image4 with the same framing, lighting and color grade, then continues smoothly.
 Keep every character's face, skin color, costume, ornaments and weapons identical to the reference images in all shots.
+HANUMAN and GARUDA are two completely separate beings and must never blend: HANUMAN = monkey face, tail, no wings; GARUDA = eagle head with beak, wings, no tail.
 The final shot must end on a clean, stable frame so the next clip can start from it.
 
 FINAL OUTPUT:
@@ -5091,8 +5094,8 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image1 exactly in every shot.
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image2 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image2 exactly in every shot.
 GANDHAMADAN PARVAT: match image3 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -5126,6 +5129,7 @@ Generate visuals only. Do not generate narration, voiceover, spoken dialogue, ch
 CONTINUITY REQUIREMENTS:
 SHOT 1 begins exactly from image4 with the same framing, lighting and color grade, then continues smoothly.
 Keep every character's face, skin color, costume, ornaments and weapons identical to the reference images in all shots.
+HANUMAN and GARUDA are two completely separate beings and must never blend: HANUMAN = monkey face, tail, no wings; GARUDA = eagle head with beak, wings, no tail.
 The final shot must end on a clean, stable frame so the next clip can start from it.
 
 FINAL OUTPUT:
@@ -5153,8 +5157,8 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image1 exactly in every shot.
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image2 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image2 exactly in every shot.
 GANDHAMADAN PARVAT: match image3 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -5188,6 +5192,7 @@ Generate visuals only. Do not generate narration, voiceover, spoken dialogue, ch
 CONTINUITY REQUIREMENTS:
 SHOT 1 begins exactly from image4 with the same framing, lighting and color grade, then continues smoothly.
 Keep every character's face, skin color, costume, ornaments and weapons identical to the reference images in all shots.
+HANUMAN and GARUDA are two completely separate beings and must never blend: HANUMAN = monkey face, tail, no wings; GARUDA = eagle head with beak, wings, no tail.
 The final shot must end on a clean, stable frame so the next clip can start from it.
 
 FINAL OUTPUT:
@@ -5215,8 +5220,8 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image1 exactly in every shot.
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image2 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image2 exactly in every shot.
 GANDHAMADAN PARVAT: match image3 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -5250,6 +5255,7 @@ Generate visuals only. Do not generate narration, voiceover, spoken dialogue, ch
 CONTINUITY REQUIREMENTS:
 SHOT 1 begins exactly from image4 with the same framing, lighting and color grade, then continues smoothly.
 Keep every character's face, skin color, costume, ornaments and weapons identical to the reference images in all shots.
+HANUMAN and GARUDA are two completely separate beings and must never blend: HANUMAN = monkey face, tail, no wings; GARUDA = eagle head with beak, wings, no tail.
 The final shot must end on a clean, stable frame so the next clip can start from it.
 
 FINAL OUTPUT:
@@ -5277,8 +5283,8 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image1 exactly in every shot.
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image2 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image2 exactly in every shot.
 GANDHAMADAN PARVAT: match image3 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -5312,6 +5318,7 @@ Generate visuals only. Do not generate narration, voiceover, spoken dialogue, ch
 CONTINUITY REQUIREMENTS:
 SHOT 1 begins exactly from image4 with the same framing, lighting and color grade, then continues smoothly.
 Keep every character's face, skin color, costume, ornaments and weapons identical to the reference images in all shots.
+HANUMAN and GARUDA are two completely separate beings and must never blend: HANUMAN = monkey face, tail, no wings; GARUDA = eagle head with beak, wings, no tail.
 The final shot must end on a clean, stable frame so the next clip can start from it.
 
 FINAL OUTPUT:
@@ -5338,7 +5345,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image1 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image1 exactly in every shot.
 GANDHAMADAN PARVAT: match image2 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -5398,7 +5405,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image1 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image1 exactly in every shot.
 GANDHAMADAN PARVAT: match image2 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -5458,7 +5465,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image1 exactly in every shot.
 GANDHAMADAN PARVAT: match image2 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -5518,7 +5525,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image1 exactly in every shot.
 GANDHAMADAN PARVAT: match image2 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -5578,7 +5585,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image1 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image1 exactly in every shot.
 DWARKA CITY: match image2 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -5638,7 +5645,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image1 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image1 exactly in every shot.
 DWARKA RAJSABHA: match image2 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -5699,7 +5706,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image1 exactly in every shot.
 KRISHNA: soft sky-blue skin, gold crown with ONE upright peacock feather in front, yellow silk pitambar, long vaijayanti flower garland, golden-banded flute at the waist, gentle smile. Match image2 exactly in every shot.
 DWARKA RAJSABHA: match image3 exactly (location design).
 
@@ -5761,8 +5768,8 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image1 exactly in every shot.
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image2 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image1 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image2 exactly in every shot.
 DWARKA RAJSABHA: match image3 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -5796,6 +5803,7 @@ Generate visuals only. Do not generate narration, voiceover, spoken dialogue, ch
 CONTINUITY REQUIREMENTS:
 SHOT 1 begins exactly from image4 with the same framing, lighting and color grade, then continues smoothly.
 Keep every character's face, skin color, costume, ornaments and weapons identical to the reference images in all shots.
+HANUMAN and GARUDA are two completely separate beings and must never blend: HANUMAN = monkey face, tail, no wings; GARUDA = eagle head with beak, wings, no tail.
 The final shot must end on a clean, stable frame so the next clip can start from it.
 
 FINAL OUTPUT:
@@ -5824,7 +5832,7 @@ Epic live-action Hindu mythology, photorealistic divine characters, intricate tr
 
 CHARACTER CONSISTENCY:
 KRISHNA: soft sky-blue skin, gold crown with ONE upright peacock feather in front, yellow silk pitambar, long vaijayanti flower garland, golden-banded flute at the waist, gentle smile. Match image1 exactly in every shot.
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image2 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image2 exactly in every shot.
 DWARKA RAJSABHA: match image3 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -5884,7 +5892,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image1 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image1 exactly in every shot.
 DWARKA GATE: match image2 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -5944,7 +5952,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image1 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image1 exactly in every shot.
 DWARKA GATE: match image2 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -6004,7 +6012,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image1 exactly in every shot.
 DWARKA GATE: match image2 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -6064,7 +6072,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image1 exactly in every shot.
 DWARKA GATE: match image2 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -6125,7 +6133,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image1 exactly in every shot.
 SUDARSHAN DVARPAL: radiant young warrior, warm golden human skin, fiery orange glowing eyes, gold armor with chakra engravings, sun-crest helmet-crown, orange-red dhoti, tall gold spear, a spinning ring of fire behind his head. Match image2 exactly in every shot.
 DWARKA GATE: match image3 exactly (location design).
 
@@ -6187,7 +6195,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image1 exactly in every shot.
 SUDARSHAN DVARPAL: radiant young warrior, warm golden human skin, fiery orange glowing eyes, gold armor with chakra engravings, sun-crest helmet-crown, orange-red dhoti, tall gold spear, a spinning ring of fire behind his head. Match image2 exactly in every shot.
 DWARKA GATE: match image3 exactly (location design).
 
@@ -6249,7 +6257,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image1 exactly in every shot.
 SUDARSHAN DVARPAL: radiant young warrior, warm golden human skin, fiery orange glowing eyes, gold armor with chakra engravings, sun-crest helmet-crown, orange-red dhoti, tall gold spear, a spinning ring of fire behind his head. Match image2 exactly in every shot.
 DWARKA GATE: match image3 exactly (location design).
 
@@ -6311,7 +6319,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image1 exactly in every shot.
 SUDARSHAN DVARPAL: radiant young warrior, warm golden human skin, fiery orange glowing eyes, gold armor with chakra engravings, sun-crest helmet-crown, orange-red dhoti, tall gold spear, a spinning ring of fire behind his head. Match image2 exactly in every shot.
 DWARKA GATE: match image3 exactly (location design).
 
@@ -6373,7 +6381,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image1 exactly in every shot.
 SUDARSHAN DVARPAL: radiant young warrior, warm golden human skin, fiery orange glowing eyes, gold armor with chakra engravings, sun-crest helmet-crown, orange-red dhoti, tall gold spear, a spinning ring of fire behind his head. Match image2 exactly in every shot.
 DWARKA GATE: match image3 exactly (location design).
 
@@ -6435,7 +6443,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image1 exactly in every shot.
 SUDARSHAN DVARPAL: radiant young warrior, warm golden human skin, fiery orange glowing eyes, gold armor with chakra engravings, sun-crest helmet-crown, orange-red dhoti, tall gold spear, a spinning ring of fire behind his head. Match image2 exactly in every shot.
 DWARKA GATE: match image3 exactly (location design).
 
@@ -6497,7 +6505,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image1 exactly in every shot.
 SUDARSHAN DVARPAL: radiant young warrior, warm golden human skin, fiery orange glowing eyes, gold armor with chakra engravings, sun-crest helmet-crown, orange-red dhoti, tall gold spear, a spinning ring of fire behind his head. Match image2 exactly in every shot.
 DWARKA GATE: match image3 exactly (location design).
 
@@ -6560,7 +6568,7 @@ Epic live-action Hindu mythology, photorealistic divine characters, intricate tr
 
 CHARACTER CONSISTENCY:
 SUDARSHAN CHAKRA: golden discus with many fine spokes, serrated sun-ray teeth on the rim, lotus engraving and red gems, ringed with orange-gold fire. Match image1 exactly in every shot.
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image2 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image2 exactly in every shot.
 DWARKA GATE: match image3 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -6622,7 +6630,7 @@ Epic live-action Hindu mythology, photorealistic divine characters, intricate tr
 
 CHARACTER CONSISTENCY:
 SUDARSHAN CHAKRA: golden discus with many fine spokes, serrated sun-ray teeth on the rim, lotus engraving and red gems, ringed with orange-gold fire. Match image1 exactly in every shot.
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image2 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image2 exactly in every shot.
 DWARKA GATE: match image3 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -6684,7 +6692,7 @@ Epic live-action Hindu mythology, photorealistic divine characters, intricate tr
 
 CHARACTER CONSISTENCY:
 SUDARSHAN CHAKRA: golden discus with many fine spokes, serrated sun-ray teeth on the rim, lotus engraving and red gems, ringed with orange-gold fire. Match image1 exactly in every shot.
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image2 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image2 exactly in every shot.
 DWARKA GATE: match image3 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -6746,7 +6754,7 @@ Epic live-action Hindu mythology, photorealistic divine characters, intricate tr
 
 CHARACTER CONSISTENCY:
 SUDARSHAN CHAKRA: golden discus with many fine spokes, serrated sun-ray teeth on the rim, lotus engraving and red gems, ringed with orange-gold fire. Match image1 exactly in every shot.
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image2 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image2 exactly in every shot.
 DWARKA GATE: match image3 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -6806,7 +6814,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image1 exactly in every shot.
 DWARKA GATE: match image2 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -6866,7 +6874,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image1 exactly in every shot.
 DWARKA GATE: match image2 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -6927,7 +6935,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image1 exactly in every shot.
 SUDARSHAN CHAKRA: golden discus with many fine spokes, serrated sun-ray teeth on the rim, lotus engraving and red gems, ringed with orange-gold fire. Match image2 exactly in every shot.
 DWARKA GATE: match image3 exactly (location design).
 
@@ -6989,7 +6997,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image1 exactly in every shot.
 SUDARSHAN CHAKRA: golden discus with many fine spokes, serrated sun-ray teeth on the rim, lotus engraving and red gems, ringed with orange-gold fire. Match image2 exactly in every shot.
 DWARKA GATE: match image3 exactly (location design).
 
@@ -7051,7 +7059,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image1 exactly in every shot.
 SUDARSHAN CHAKRA: golden discus with many fine spokes, serrated sun-ray teeth on the rim, lotus engraving and red gems, ringed with orange-gold fire. Match image2 exactly in every shot.
 DWARKA GATE: match image3 exactly (location design).
 
@@ -7113,7 +7121,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image1 exactly in every shot.
 SUDARSHAN CHAKRA: golden discus with many fine spokes, serrated sun-ray teeth on the rim, lotus engraving and red gems, ringed with orange-gold fire. Match image2 exactly in every shot.
 DWARKA GATE: match image3 exactly (location design).
 
@@ -7598,7 +7606,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image1 exactly in every shot.
 DWARKA RAJSABHA: match image2 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -7658,7 +7666,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image1 exactly in every shot.
 DWARKA RAJSABHA: match image2 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -7720,7 +7728,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image1 exactly in every shot.
 KRISHNA: soft sky-blue skin, gold crown with ONE upright peacock feather in front, yellow silk pitambar, long vaijayanti flower garland, golden-banded flute at the waist, gentle smile. Match image2 exactly in every shot.
 RAMA: soft sky-blue skin, gold crown with a sun emblem and NO peacock feather, saffron-yellow silk dhoti and uttariya, tall golden bow in the left hand, quiver of arrows on the back. Match image3 exactly in every shot.
 DWARKA RAJSABHA: match image4 exactly (location design).
@@ -7782,7 +7790,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image1 exactly in every shot.
 DWARKA RAJSABHA: match image2 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -7843,7 +7851,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image1 exactly in every shot.
 KRISHNA: soft sky-blue skin, gold crown with ONE upright peacock feather in front, yellow silk pitambar, long vaijayanti flower garland, golden-banded flute at the waist, gentle smile. Match image2 exactly in every shot.
 DWARKA RAJSABHA: match image3 exactly (location design).
 
@@ -7906,7 +7914,7 @@ Epic live-action Hindu mythology, photorealistic divine characters, intricate tr
 
 CHARACTER CONSISTENCY:
 KRISHNA: soft sky-blue skin, gold crown with ONE upright peacock feather in front, yellow silk pitambar, long vaijayanti flower garland, golden-banded flute at the waist, gentle smile. Match image1 exactly in every shot.
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image2 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image2 exactly in every shot.
 DWARKA RAJSABHA: match image3 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -7967,7 +7975,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image1 exactly in every shot.
 SUDARSHAN CHAKRA: golden discus with many fine spokes, serrated sun-ray teeth on the rim, lotus engraving and red gems, ringed with orange-gold fire. Match image2 exactly in every shot.
 DWARKA RAJSABHA: match image3 exactly (location design).
 
@@ -8030,7 +8038,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image1 exactly in every shot.
 KRISHNA: soft sky-blue skin, gold crown with ONE upright peacock feather in front, yellow silk pitambar, long vaijayanti flower garland, golden-banded flute at the waist, gentle smile. Match image2 exactly in every shot.
 SUDARSHAN CHAKRA: golden discus with many fine spokes, serrated sun-ray teeth on the rim, lotus engraving and red gems, ringed with orange-gold fire. Match image3 exactly in every shot.
 DWARKA RAJSABHA: match image4 exactly (location design).
@@ -8154,7 +8162,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image1 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image1 exactly in every shot.
 DWARKA RAJSABHA: match image2 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -8276,7 +8284,7 @@ Epic live-action Hindu mythology, photorealistic divine characters, intricate tr
 
 CHARACTER CONSISTENCY:
 SATYABHAMA: natural wheat-toned human skin, deep red Banarasi silk saree with heavy gold zari, VERY heavy diamond-gold-pearl jewelry, large gold nath, maang tikka, braid with golden flowers. Match image1 exactly in every shot.
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image2 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image2 exactly in every shot.
 DWARKA RAJSABHA: match image3 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -8339,7 +8347,7 @@ Epic live-action Hindu mythology, photorealistic divine characters, intricate tr
 
 CHARACTER CONSISTENCY:
 SATYABHAMA: natural wheat-toned human skin, deep red Banarasi silk saree with heavy gold zari, VERY heavy diamond-gold-pearl jewelry, large gold nath, maang tikka, braid with golden flowers. Match image1 exactly in every shot.
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image2 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image2 exactly in every shot.
 KRISHNA: soft sky-blue skin, gold crown with ONE upright peacock feather in front, yellow silk pitambar, long vaijayanti flower garland, golden-banded flute at the waist, gentle smile. Match image3 exactly in every shot.
 DWARKA RAJSABHA: match image4 exactly (location design).
 
@@ -8402,7 +8410,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image1 exactly in every shot.
 KRISHNA: soft sky-blue skin, gold crown with ONE upright peacock feather in front, yellow silk pitambar, long vaijayanti flower garland, golden-banded flute at the waist, gentle smile. Match image2 exactly in every shot.
 SATYABHAMA: natural wheat-toned human skin, deep red Banarasi silk saree with heavy gold zari, VERY heavy diamond-gold-pearl jewelry, large gold nath, maang tikka, braid with golden flowers. Match image3 exactly in every shot.
 DWARKA RAJSABHA: match image4 exactly (location design).
@@ -8466,7 +8474,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image1 exactly in every shot.
 KRISHNA: soft sky-blue skin, gold crown with ONE upright peacock feather in front, yellow silk pitambar, long vaijayanti flower garland, golden-banded flute at the waist, gentle smile. Match image2 exactly in every shot.
 SATYABHAMA: natural wheat-toned human skin, deep red Banarasi silk saree with heavy gold zari, VERY heavy diamond-gold-pearl jewelry, large gold nath, maang tikka, braid with golden flowers. Match image3 exactly in every shot.
 DWARKA RAJSABHA: match image4 exactly (location design).
@@ -8772,7 +8780,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image1 exactly in every shot.
 RUKMINI: natural wheat-toned human skin, simple cream silk saree with thin gold border, minimal jewelry (one thin necklace, small earrings), jasmine in a simple braid, serene smile. Match image2 exactly in every shot.
 SATYABHAMA: natural wheat-toned human skin, deep red Banarasi silk saree with heavy gold zari, VERY heavy diamond-gold-pearl jewelry, large gold nath, maang tikka, braid with golden flowers. Match image3 exactly in every shot.
 DWARKA RAJSABHA: match image4 exactly (location design).
@@ -8895,8 +8903,8 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image1 exactly in every shot.
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image2 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image2 exactly in every shot.
 DWARKA RAJSABHA: match image3 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -8930,6 +8938,7 @@ Generate visuals only. Do not generate narration, voiceover, spoken dialogue, ch
 CONTINUITY REQUIREMENTS:
 SHOT 1 begins exactly from image4 with the same framing, lighting and color grade, then continues smoothly.
 Keep every character's face, skin color, costume, ornaments and weapons identical to the reference images in all shots.
+HANUMAN and GARUDA are two completely separate beings and must never blend: HANUMAN = monkey face, tail, no wings; GARUDA = eagle head with beak, wings, no tail.
 The final shot must end on a clean, stable frame so the next clip can start from it.
 
 FINAL OUTPUT:
@@ -8957,8 +8966,8 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image1 exactly in every shot.
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image2 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image2 exactly in every shot.
 DWARKA RAJSABHA: match image3 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -8992,6 +9001,7 @@ Generate visuals only. Do not generate narration, voiceover, spoken dialogue, ch
 CONTINUITY REQUIREMENTS:
 SHOT 1 begins exactly from image4 with the same framing, lighting and color grade, then continues smoothly.
 Keep every character's face, skin color, costume, ornaments and weapons identical to the reference images in all shots.
+HANUMAN and GARUDA are two completely separate beings and must never blend: HANUMAN = monkey face, tail, no wings; GARUDA = eagle head with beak, wings, no tail.
 The final shot must end on a clean, stable frame so the next clip can start from it.
 
 FINAL OUTPUT:
@@ -9019,8 +9029,8 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image1 exactly in every shot.
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image2 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image1 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image2 exactly in every shot.
 DWARKA RAJSABHA: match image3 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -9054,6 +9064,7 @@ Generate visuals only. Do not generate narration, voiceover, spoken dialogue, ch
 CONTINUITY REQUIREMENTS:
 SHOT 1 begins exactly from image4 with the same framing, lighting and color grade, then continues smoothly.
 Keep every character's face, skin color, costume, ornaments and weapons identical to the reference images in all shots.
+HANUMAN and GARUDA are two completely separate beings and must never blend: HANUMAN = monkey face, tail, no wings; GARUDA = eagle head with beak, wings, no tail.
 The final shot must end on a clean, stable frame so the next clip can start from it.
 
 FINAL OUTPUT:
@@ -9081,8 +9092,8 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image1 exactly in every shot.
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image2 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image1 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image2 exactly in every shot.
 DWARKA RAJSABHA: match image3 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -9116,6 +9127,7 @@ Generate visuals only. Do not generate narration, voiceover, spoken dialogue, ch
 CONTINUITY REQUIREMENTS:
 SHOT 1 begins exactly from image4 with the same framing, lighting and color grade, then continues smoothly.
 Keep every character's face, skin color, costume, ornaments and weapons identical to the reference images in all shots.
+HANUMAN and GARUDA are two completely separate beings and must never blend: HANUMAN = monkey face, tail, no wings; GARUDA = eagle head with beak, wings, no tail.
 The final shot must end on a clean, stable frame so the next clip can start from it.
 
 FINAL OUTPUT:
@@ -9144,7 +9156,7 @@ Epic live-action Hindu mythology, photorealistic divine characters, intricate tr
 
 CHARACTER CONSISTENCY:
 SUDARSHAN CHAKRA: golden discus with many fine spokes, serrated sun-ray teeth on the rim, lotus engraving and red gems, ringed with orange-gold fire. Match image1 exactly in every shot.
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image2 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image2 exactly in every shot.
 DWARKA RAJSABHA: match image3 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -9268,7 +9280,7 @@ Epic live-action Hindu mythology, photorealistic divine characters, intricate tr
 
 CHARACTER CONSISTENCY:
 SATYABHAMA: natural wheat-toned human skin, deep red Banarasi silk saree with heavy gold zari, VERY heavy diamond-gold-pearl jewelry, large gold nath, maang tikka, braid with golden flowers. Match image1 exactly in every shot.
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image2 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image2 exactly in every shot.
 DWARKA RAJSABHA: match image3 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -9390,8 +9402,8 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image1 exactly in every shot.
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image2 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image1 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image2 exactly in every shot.
 SATYABHAMA: natural wheat-toned human skin, deep red Banarasi silk saree with heavy gold zari, VERY heavy diamond-gold-pearl jewelry, large gold nath, maang tikka, braid with golden flowers. Match image3 exactly in every shot.
 DWARKA RAJSABHA: match image4 exactly (location design).
 
@@ -9426,6 +9438,7 @@ Generate visuals only. Do not generate narration, voiceover, spoken dialogue, ch
 CONTINUITY REQUIREMENTS:
 SHOT 1 begins exactly from image5 with the same framing, lighting and color grade, then continues smoothly.
 Keep every character's face, skin color, costume, ornaments and weapons identical to the reference images in all shots.
+HANUMAN and GARUDA are two completely separate beings and must never blend: HANUMAN = monkey face, tail, no wings; GARUDA = eagle head with beak, wings, no tail.
 The final shot must end on a clean, stable frame so the next clip can start from it.
 
 FINAL OUTPUT:
@@ -9453,7 +9466,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image1 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image1 exactly in every shot.
 SATYABHAMA: natural wheat-toned human skin, deep red Banarasi silk saree with heavy gold zari, VERY heavy diamond-gold-pearl jewelry, large gold nath, maang tikka, braid with golden flowers. Match image2 exactly in every shot.
 DWARKA RAJSABHA: match image3 exactly (location design).
 
@@ -9516,7 +9529,7 @@ Epic live-action Hindu mythology, photorealistic divine characters, intricate tr
 
 CHARACTER CONSISTENCY:
 KRISHNA: soft sky-blue skin, gold crown with ONE upright peacock feather in front, yellow silk pitambar, long vaijayanti flower garland, golden-banded flute at the waist, gentle smile. Match image1 exactly in every shot.
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image2 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image2 exactly in every shot.
 DWARKA RAJSABHA: match image3 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -9578,7 +9591,7 @@ Epic live-action Hindu mythology, photorealistic divine characters, intricate tr
 
 CHARACTER CONSISTENCY:
 KRISHNA: soft sky-blue skin, gold crown with ONE upright peacock feather in front, yellow silk pitambar, long vaijayanti flower garland, golden-banded flute at the waist, gentle smile. Match image1 exactly in every shot.
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image2 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image2 exactly in every shot.
 DWARKA RAJSABHA: match image3 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -9638,7 +9651,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image1 exactly in every shot.
 DWARKA RAJSABHA: match image2 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -9699,7 +9712,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image1 exactly in every shot.
 RAMA: soft sky-blue skin, gold crown with a sun emblem and NO peacock feather, saffron-yellow silk dhoti and uttariya, tall golden bow in the left hand, quiver of arrows on the back. Match image2 exactly in every shot.
 DWARKA RAJSABHA: match image3 exactly (location design).
 
@@ -9762,7 +9775,7 @@ Epic live-action Hindu mythology, photorealistic divine characters, intricate tr
 
 CHARACTER CONSISTENCY:
 KRISHNA: soft sky-blue skin, gold crown with ONE upright peacock feather in front, yellow silk pitambar, long vaijayanti flower garland, golden-banded flute at the waist, gentle smile. Match image1 exactly in every shot.
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image2 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image2 exactly in every shot.
 DWARKA RAJSABHA: match image3 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -9824,7 +9837,7 @@ Epic live-action Hindu mythology, photorealistic divine characters, intricate tr
 
 CHARACTER CONSISTENCY:
 KRISHNA: soft sky-blue skin, gold crown with ONE upright peacock feather in front, yellow silk pitambar, long vaijayanti flower garland, golden-banded flute at the waist, gentle smile. Match image1 exactly in every shot.
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image2 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image2 exactly in every shot.
 DWARKA RAJSABHA: match image3 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -9884,7 +9897,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image1 exactly in every shot.
 DWARKA CITY: match image2 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
@@ -9946,8 +9959,8 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image1 exactly in every shot.
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image2 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image1 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image2 exactly in every shot.
 SATYABHAMA: natural wheat-toned human skin, deep red Banarasi silk saree with heavy gold zari, VERY heavy diamond-gold-pearl jewelry, large gold nath, maang tikka, braid with golden flowers. Match image3 exactly in every shot.
 DWARKA CITY: match image4 exactly (location design).
 
@@ -9982,6 +9995,7 @@ Generate visuals only. Do not generate narration, voiceover, spoken dialogue, ch
 CONTINUITY REQUIREMENTS:
 SHOT 1 begins exactly from image5 with the same framing, lighting and color grade, then continues smoothly.
 Keep every character's face, skin color, costume, ornaments and weapons identical to the reference images in all shots.
+HANUMAN and GARUDA are two completely separate beings and must never blend: HANUMAN = monkey face, tail, no wings; GARUDA = eagle head with beak, wings, no tail.
 The final shot must end on a clean, stable frame so the next clip can start from it.
 
 FINAL OUTPUT:
@@ -10119,7 +10133,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image1 exactly in every shot.
 
 SCENE CONTEXT (what this 10-second clip must show):
 A devotee in a temple offers flowers and a diya before an idol of HANUMAN, bowing humbly.
@@ -10177,7 +10191,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image1 exactly in every shot.
 
 SCENE CONTEXT (what this 10-second clip must show):
 Symbolic: dark smoke leaves the devotee's chest and golden light enters it; the diya flame grows bright.
@@ -10237,7 +10251,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image1 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail. Match image1 exactly in every shot.
 SATYABHAMA: natural wheat-toned human skin, deep red Banarasi silk saree with heavy gold zari, VERY heavy diamond-gold-pearl jewelry, large gold nath, maang tikka, braid with golden flowers. Match image2 exactly in every shot.
 SUDARSHAN CHAKRA: golden discus with many fine spokes, serrated sun-ray teeth on the rim, lotus engraving and red gems, ringed with orange-gold fire. Match image3 exactly in every shot.
 
@@ -10298,7 +10312,7 @@ GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. Match image1 exactly in every shot.
+HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak. Match image1 exactly in every shot.
 KRISHNA: soft sky-blue skin, gold crown with ONE upright peacock feather in front, yellow silk pitambar, long vaijayanti flower garland, golden-banded flute at the waist, gentle smile. Match image2 exactly in every shot.
 
 SCENE CONTEXT (what this 10-second clip must show):

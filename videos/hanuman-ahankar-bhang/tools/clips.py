@@ -18,8 +18,8 @@ KIND = {
 
 LOOK = {
     "KRISHNA": "KRISHNA: soft sky-blue skin, gold crown with ONE upright peacock feather in front, yellow silk pitambar, long vaijayanti flower garland, golden-banded flute at the waist, gentle smile",
-    "HANUMAN": "HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip",
-    "GARUDA": "GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA",
+    "HANUMAN": "HANUMAN: true vanara face with forward muzzle and golden-brown fur, red-orange sindoor tilak, modest gold crown, saffron dhoti and uttariya, rudraksha necklace, long tail, gold gada with red cloth grip. HANUMAN has NO wings and NO beak",
+    "GARUDA": "GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA or HANUMAN; GARUDA has NO monkey face and NO tail",
     "SATYABHAMA": "SATYABHAMA: natural wheat-toned human skin, deep red Banarasi silk saree with heavy gold zari, VERY heavy diamond-gold-pearl jewelry, large gold nath, maang tikka, braid with golden flowers",
     "RUKMINI": "RUKMINI: natural wheat-toned human skin, simple cream silk saree with thin gold border, minimal jewelry (one thin necklace, small earrings), jasmine in a simple braid, serene smile",
     "SUDARSHAN DVARPAL": "SUDARSHAN DVARPAL: radiant young warrior, warm golden human skin, fiery orange glowing eyes, gold armor with chakra engravings, sun-crest helmet-crown, orange-red dhoti, tall gold spear, a spinning ring of fire behind his head",
@@ -112,6 +112,7 @@ def message(cid, uploads, shots, has_last):
     if has_last:
         L.append(f"SHOT 1 begins exactly from image{len(uploads)+1} with the same framing, lighting and color grade, then continues smoothly.")
     L += ["Keep every character's face, skin color, costume, ornaments and weapons identical to the reference images in all shots.",
+          *(["HANUMAN and GARUDA are two completely separate beings and must never blend: HANUMAN = monkey face, tail, no wings; GARUDA = eagle head with beak, wings, no tail."] if "HANUMAN" in uploads and "GARUDA" in uploads else []),
           "The final shot must end on a clean, stable frame so the next clip can start from it.", "", "FINAL OUTPUT:",
           f"One 10-second cinematic 16:9 video containing all {len(shots)} shots in order, visuals only, no text on screen."]
     return "\n".join(L)
