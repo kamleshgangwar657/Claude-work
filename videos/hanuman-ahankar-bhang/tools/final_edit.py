@@ -8,7 +8,8 @@ from pathlib import Path
 import numpy as np
 ROOT = Path(__file__).resolve().parent.parent
 W = Path(sys.argv[1]); CLIPS = W / "clips"; VO = W / "voclip"; TMP = W / "edit"; TMP.mkdir(exist_ok=True)
-OUT = ROOT / "final" / "final_video.mp4"; OUT.parent.mkdir(exist_ok=True)
+import os
+OUT = Path(os.environ.get("OUT_FILE", ROOT / "final" / "final_video.mp4")); OUT.parent.mkdir(exist_ok=True)
 VBR = sys.argv[2] if len(sys.argv) > 2 else "2100k"
 XF = 0.6; FADE_IN = 0.8; FADE_OUT = 1.8; CLIP_VOL = 0.14; MUS_VOL, XM, SKIP = 0.30, 1.5, 2.5; SR = 44100
 LIGHT = (ROOT / "tools/lighting_filter.txt").read_text().strip()
