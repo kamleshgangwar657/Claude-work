@@ -8975,25 +8975,25 @@ Close-up of GARUDA confessing, ashamed; the hall listens.
 Mood and sound feel: soft strings; repentance.
 
 SHOT 1 — CONFESSION
-Close-up of GARUDA speaking, ashamed, keeping exactly the same characters, setting, lighting and mood as the scene context.
+Close-up of eagle-headed GARUDA, hooked golden beak and golden-brown feathered face, ashamed.
 
 SHOT 2 — EYES DOWN
-His eyes lowered, keeping exactly the same characters, setting, lighting and mood as the scene context.
+GARUDA's sharp eagle eyes lowered, beak pointing down, feathers ruffled.
 
 SHOT 3 — HAND ON HEART
-Hand on his chest, keeping exactly the same characters, setting, lighting and mood as the scene context.
+GARUDA, eagle head bowed, places a feathered hand on his chest; his golden wings fold low.
 
 SHOT 4 — HANUMAN LISTENS
-HANUMAN listens, keeping exactly the same characters, setting, lighting and mood as the scene context.
+Separately, monkey-faced HANUMAN with his tail and no wings listens kindly.
 
 SHOT 5 — COURT
-The hall listens, keeping exactly the same characters, setting, lighting and mood as the scene context.
+Wide shot: eagle-headed GARUDA and monkey-faced HANUMAN facing each other as two clearly different beings, the hall listening.
 
 SHOT 6 — QUIET
-Quiet, keeping exactly the same characters, setting, lighting and mood as the scene context.
+GARUDA's beak and HANUMAN's gentle monkey face in a calm two-shot.
 
 SHOT 7 — HOLD
-Hold, keeping exactly the same characters, setting, lighting and mood as the scene context.
+Hold the two-shot steady, keeping exactly the same characters, setting, lighting and mood as the scene context.
 
 AUDIO AND GENERATION RESTRICTIONS:
 Generate visuals only. Do not generate narration, voiceover, spoken dialogue, chanting, lyrics, subtitles, captions, written words, or title cards. Do not attempt to reproduce any narration visually as text. The shots must communicate the scene entirely through cinematic imagery, character actions, environmental movement, lighting, and visual storytelling. Characters may move their lips when speaking, but no audible words. No additional characters with identifiable designs unless described. Never show the three-panel reference sheet layout.

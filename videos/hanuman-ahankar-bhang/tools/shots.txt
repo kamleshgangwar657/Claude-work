@@ -1175,13 +1175,13 @@ HUMBLED | Close-up of his humbled face.
 COURT | Courtiers watch.
 HOLD | Hold.
 ## S74_C2
-CONFESSION | Close-up of GARUDA speaking, ashamed.
-EYES DOWN | His eyes lowered.
-HAND ON HEART | Hand on his chest.
-HANUMAN LISTENS | HANUMAN listens.
-COURT | The hall listens.
-QUIET | Quiet.
-HOLD | Hold.
+CONFESSION | Close-up of eagle-headed GARUDA, hooked golden beak and golden-brown feathered face, ashamed.
+EYES DOWN | GARUDA's sharp eagle eyes lowered, beak pointing down, feathers ruffled.
+HAND ON HEART | GARUDA, eagle head bowed, places a feathered hand on his chest; his golden wings fold low.
+HANUMAN LISTENS | Separately, monkey-faced HANUMAN with his tail and no wings listens kindly.
+COURT | Wide shot: eagle-headed GARUDA and monkey-faced HANUMAN facing each other as two clearly different beings, the hall listening.
+QUIET | GARUDA's beak and HANUMAN's gentle monkey face in a calm two-shot.
+HOLD | Hold the two-shot steady.
 ## S75_C1
 QUICK STEP | HANUMAN steps forward quickly.
 LIFTS | He lifts GARUDA by the shoulders.
