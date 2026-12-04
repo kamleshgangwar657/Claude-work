@@ -20,7 +20,7 @@ for c in json.load(open('$D/msgs/manifest.json')): print(c['id']+'|'+'|'.join(c[
     echo "retry $id" >> $D/batch.log
   done
   if [ ! -f $D/clips/$id.mp4 ]; then echo "FAILED $id" >> $D/batch.log; exit 1; fi
-  cp $D/clips/$id.mp4 $OUTREPO/
+  : clips stay in WORK, too big for git
   echo >> $D/batch.log
   [ -f $D/stop_after ] && grep -qx "$id" $D/stop_after && { echo STOPPED >> $D/batch.log; exit 0; }
 done
