@@ -5843,10 +5843,10 @@ SHOT 1 — KRISHNA ASKS
 KRISHNA smiles sweetly and speaks, keeping exactly the same characters, setting, lighting and mood as the scene context.
 
 SHOT 2 — GARUDA
-GARUDA lowers his head, keeping exactly the same characters, setting, lighting and mood as the scene context.
+Eagle-headed GARUDA, golden-brown feathers, lowers his beak in embarrassment.
 
 SHOT 3 — SILENCE
-Garuda has no words, keeping exactly the same characters, setting, lighting and mood as the scene context.
+Close-up of GARUDA's eagle face and hooked beak, silent.
 
 SHOT 4 — HANUMAN
 HANUMAN sits humbly, keeping exactly the same characters, setting, lighting and mood as the scene context.
@@ -5855,10 +5855,10 @@ SHOT 5 — KRISHNA'S SMILE
 Close-up of Krishna's playful smile, keeping exactly the same characters, setting, lighting and mood as the scene context.
 
 SHOT 6 — SHAME
-Garuda's eyes lowered, keeping exactly the same characters, setting, lighting and mood as the scene context.
+Close-up of GARUDA's eagle eyes lowered, golden feathers ruffled, beak closed.
 
 SHOT 7 — HOLD
-Wide shot, keeping exactly the same characters, setting, lighting and mood as the scene context.
+Wide shot of the hall: KRISHNA on the throne, HANUMAN seated humbly, eagle-headed GARUDA standing with wings folded.
 
 AUDIO AND GENERATION RESTRICTIONS:
 Generate visuals only. Do not generate narration, voiceover, spoken dialogue, chanting, lyrics, subtitles, captions, written words, or title cards. Do not attempt to reproduce any narration visually as text. The shots must communicate the scene entirely through cinematic imagery, character actions, environmental movement, lighting, and visual storytelling. Characters may move their lips when speaking, but no audible words. No additional characters with identifiable designs unless described. Never show the three-panel reference sheet layout.

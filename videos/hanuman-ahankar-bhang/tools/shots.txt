@@ -768,12 +768,12 @@ SWEAT | A drop of sweat falls.
 HOLD | Hold on Garuda.
 ## S49_C1
 KRISHNA ASKS | KRISHNA smiles sweetly and speaks.
-GARUDA | GARUDA lowers his head.
-SILENCE | Garuda has no words.
+GARUDA | Eagle-headed GARUDA, golden-brown feathers, lowers his beak in embarrassment.
+SILENCE | Close-up of GARUDA's eagle face and hooked beak, silent.
 HANUMAN | HANUMAN sits humbly.
 KRISHNA'S SMILE | Close-up of Krishna's playful smile.
-SHAME | Garuda's eyes lowered.
-HOLD | Wide shot.
+SHAME | Close-up of GARUDA's eagle eyes lowered, golden feathers ruffled, beak closed.
+HOLD | Wide shot of the hall: KRISHNA on the throne, HANUMAN seated humbly, eagle-headed GARUDA standing with wings folded.
 ## S49_C2
 THOUGHT | GARUDA looks toward the hall entrance.
 VISION | A vision of the DWARKA GATE.
