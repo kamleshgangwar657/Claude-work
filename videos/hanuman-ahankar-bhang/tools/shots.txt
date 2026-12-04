@@ -133,7 +133,7 @@ THE UNDERWORLD | He dives through dark glowing caverns deep beneath the earth.
 THE OCEANS | He skims across a vast ocean, spray trailing behind.
 MOUNTAINS | He flies past snowy peaks in a blink.
 TRAILS OF LIGHT | Golden light trails crisscross the world.
-BACK IN THE HALL | The vision fades back to the hall where Garuda stands proudly.
+BACK IN THE HALL | The vision fades back to the hall where GARUDA, eagle-headed with golden-brown feathered arms and spread golden wings, stands proudly beside the throne.
 ## S09_C2
 KRISHNA LOOKS | KRISHNA turns his face toward Garuda.
 SOFT AMUSEMENT | Close-up of Krishna's soft amused smile.
