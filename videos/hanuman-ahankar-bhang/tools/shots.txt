@@ -567,13 +567,13 @@ PRIDE | He lifts his beak.
 KRISHNA WATCHES | Krishna smiles knowingly.
 TENSION | Two-shot.
 ## S36_C2
-PROUD BOW | GARUDA bows with a proud smile.
+PROUD BOW | Eagle-headed GARUDA, hooked golden beak and feathered face, bows proudly to KRISHNA.
 WINGS SPREAD | He spreads his wings inside the hall.
-PROMISE | He speaks confidently, fist on chest.
+PROMISE | Eagle-headed GARUDA, beak raised high, puts a feathered fist on his chest.
 COURT IMPRESSED | Courtiers look up.
-READY | He crouches to launch.
+READY | Eagle-headed GARUDA crouches to launch, wings wide.
 WIND | Wind blows across the hall.
-LAUNCH | He springs toward the window.
+LAUNCH | Eagle-headed GARUDA springs toward the window.
 ## S37_C1
 BURST OUT | GARUDA bursts out of the palace window.
 OVER THE DOMES | He soars over the golden domes of DWARKA CITY.

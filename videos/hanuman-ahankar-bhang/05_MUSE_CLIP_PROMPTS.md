@@ -4288,7 +4288,7 @@ One 10-second cinematic 16:9 video containing all 7 shots in order, visuals only
 
 ## S36_C2
 
-**Upload:** `GARUDA.png`, `DWARKA RAJSABHA.png`, `S36_C1_last.png`
+**Upload:** `KRISHNA.png`, `GARUDA.png`, `DWARKA RAJSABHA.png`, `S36_C1_last.png`
 
 ```
 SCENE 36 — GARUDA'S DOUBT (CLIP 2 OF 2)
@@ -4298,47 +4298,49 @@ FORMAT: Cinematic 16:9, photorealistic Indian mythology, premium Hollywood-level
 
 Generate exactly 7 cinematic shots in one continuous 10-second video, in the order given below.
 
-image1 : GARUDA
-image2 : DWARKA RAJSABHA (location)
-image3 : LAST FRAME OF THE PREVIOUS CLIP (SHOT 1 must start exactly from this frame)
+image1 : KRISHNA
+image2 : GARUDA
+image3 : DWARKA RAJSABHA (location)
+image4 : LAST FRAME OF THE PREVIOUS CLIP (SHOT 1 must start exactly from this frame)
 
 GLOBAL VISUAL STYLE:
 Epic live-action Hindu mythology, photorealistic divine characters, intricate traditional Indian costumes and ornaments, realistic skin textures, supernatural fire and light simulations, physically accurate water, smoke and dust, volumetric lighting, atmospheric mist, cinematic depth of field, dramatic lighting, premium film color grading, highly detailed 4K visuals, smooth cinematic camera movement. Skin colors: only KRISHNA, RAMA, VISHNU and SHIVA have blue skin; every other character has natural human skin; HANUMAN has golden-brown vanara fur and GARUDA has golden feathers. No gore or blood, no prayer flags, no modern objects. Maintain consistent character designs, environments, and visual continuity throughout all shots.
 
 CHARACTER CONSISTENCY:
-GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image1 exactly in every shot.
-DWARKA RAJSABHA: match image2 exactly (location design).
+KRISHNA: soft sky-blue skin, gold crown with ONE upright peacock feather in front, yellow silk pitambar, long vaijayanti flower garland, golden-banded flute at the waist, gentle smile. Match image1 exactly in every shot.
+GARUDA: muscular body covered in golden-brown feathered skin on arms, chest and legs (NEVER blue skin, even when standing next to KRISHNA), eagle head, hooked golden-yellow beak, huge golden wings from the back, sculpted gold feather armor, crimson-gold dhoti, ruby gold crown, eagle talon feet. GARUDA ALWAYS keeps his EAGLE HEAD with hooked beak and his golden-brown feathered arms in every shot; he never turns into a human, never gets a human face, and never looks like KRISHNA. Match image2 exactly in every shot.
+DWARKA RAJSABHA: match image3 exactly (location design).
 
 SCENE CONTEXT (what this 10-second clip must show):
 Garuda bows with a proud smile, spreads his wings in the hall and promises to bring him back in a blink.
 Mood and sound feel: sitar, wing spread; ego.
 
 SHOT 1 — PROUD BOW
-GARUDA bows with a proud smile, keeping exactly the same characters, setting, lighting and mood as the scene context.
+Eagle-headed GARUDA, hooked golden beak and feathered face, bows proudly to KRISHNA.
 
 SHOT 2 — WINGS SPREAD
 He spreads his wings inside the hall.
 
 SHOT 3 — PROMISE
-He speaks confidently, fist on chest, keeping exactly the same characters, setting, lighting and mood as the scene context.
+Eagle-headed GARUDA, beak raised high, puts a feathered fist on his chest.
 
 SHOT 4 — COURT IMPRESSED
 Courtiers look up, keeping exactly the same characters, setting, lighting and mood as the scene context.
 
 SHOT 5 — READY
-He crouches to launch, keeping exactly the same characters, setting, lighting and mood as the scene context.
+Eagle-headed GARUDA crouches to launch, wings wide.
 
 SHOT 6 — WIND
 Wind blows across the hall, keeping exactly the same characters, setting, lighting and mood as the scene context.
 
 SHOT 7 — LAUNCH
-He springs toward the window, keeping exactly the same characters, setting, lighting and mood as the scene context.
+Eagle-headed GARUDA springs toward the window, keeping exactly the same characters, setting, lighting and mood as the scene context.
 
 AUDIO AND GENERATION RESTRICTIONS:
 Generate visuals only. Do not generate narration, voiceover, spoken dialogue, chanting, lyrics, subtitles, captions, written words, or title cards. Do not attempt to reproduce any narration visually as text. The shots must communicate the scene entirely through cinematic imagery, character actions, environmental movement, lighting, and visual storytelling. Characters may move their lips when speaking, but no audible words. No additional characters with identifiable designs unless described. Never show the three-panel reference sheet layout.
 
 CONTINUITY REQUIREMENTS:
-SHOT 1 begins exactly from image3 with the same framing, lighting and color grade, then continues smoothly.
+SHOT 1 begins exactly from image4 with the same framing, lighting and color grade, then continues smoothly.
 Keep every character's face, skin color, costume, ornaments and weapons identical to the reference images in all shots.
 The final shot must end on a clean, stable frame so the next clip can start from it.
 
