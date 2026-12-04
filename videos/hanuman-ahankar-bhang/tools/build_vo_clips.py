@@ -1,0 +1,59 @@
+"""Per-clip narrator lines (tools/narration_per_clip.txt), each matched to what its 10-second clip shows; cloned narrator voice via OpenSpeaker.
+Key is injected by the environment's network proxy; the header value here is a placeholder."""
+import re, subprocess, sys, json, time, urllib.request, urllib.error
+from pathlib import Path
+ROOT = Path(__file__).resolve().parent.parent
+TMP = Path(sys.argv[1]) / "voclip"; TMP.mkdir(exist_ok=True)
+OUT = ROOT / "audio"; OUT.mkdir(exist_ok=True)
+API = "https://api.ai33.pro"; KEY = "proxy-injected"
+VOICE = {  # speaker -> (voice_id, speed, ffmpeg effect)
+    "NARRATOR": ("elevenlabs_6EphsklDopDQ6eRkwNHT", 1.0, "aecho=0.8:0.5:40:0.15"),   # Shardul K – Hindu Mythology Storyteller
+    "जलंधर":   ("elevenlabs_WffdYtALnWHwMOtLM7Hk", 1.0, "asetrate=44100*0.94,aresample=44100,aecho=0.8:0.6:60:0.3"),  # Jeet - Bollywood Villain, deeper
+    "महादेव":  ("elevenlabs_HvtjkB4qXezhvD9lP84O", 0.9, "aecho=0.8:0.7:80:0.35"),     # Pavan M - Grand Hindu Mythology
+    "नंदी":    ("elevenlabs_HBZPYXXu7MHBOUlDZtD6", 1.0, "aecho=0.8:0.6:50:0.3"),      # Rakshit - Angry & Intense
+    "असुर दूत": ("elevenlabs_QCoV0Kn148gUghevEKxC", 1.0, "anull"),                     # Raqib - Angry & Loud
+    "लक्ष्मी":  ("elevenlabs_FWGi6hLNzmq5DK8hxg9K", 1.0, "aecho=0.8:0.5:40:0.15"),     # Pratyasha M - Soft Devotional
+    "पार्वती":  ("elevenlabs_OnEBeQazKx29cIsjC5EQ", 1.0, "aecho=0.8:0.6:50:0.25"),     # Riya Rao - Epic Mythology
+    "वृंदा":   ("elevenlabs_ezeAwLRjAfnEJDChFnOB", 1.0, "aecho=0.8:0.5:40:0.2"),      # Nitya - Emotional Mythology
+}
+def req(url, data=None, headers=None):
+    h = {"xi-api-key": KEY, **(headers or {})}
+    for k in range(8):
+        try:
+            r = urllib.request.Request(url, data=data, headers=h)
+            return json.loads(urllib.request.urlopen(r, timeout=120).read())
+        except urllib.error.HTTPError as e:   # 429 / 503 server_busy: retry with backoff
+            if e.code not in (429, 500, 502, 503, 504) or k == 7: raise
+            time.sleep(int(e.headers.get("Retry-After") or 0) or 2 * (k + 1))
+def tts(text, voice, speed, out):
+    b = "----b0undary"; body = b""
+    for k, v in (("text", text), ("voice_id", voice), ("speed", str(speed))):
+        body += f'--{b}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode()
+    body += f"--{b}--\r\n".encode()
+    tid = req(f"{API}/v3/text-to-speech", body, {"Content-Type": f"multipart/form-data; boundary={b}"})["task_id"]
+    for _ in range(120):
+        t = req(f"{API}/v1/task/{tid}")
+        if t["status"] == "done":
+            subprocess.run(["curl","-sfL","-o",str(out),t["metadata"]["audio_url"]], check=True); return
+        if t["status"] == "error": raise RuntimeError(t.get("error_message"))
+        time.sleep(2)
+    raise TimeoutError(tid)
+def run(*a): subprocess.run(a, check=True, stdin=subprocess.DEVNULL, capture_output=True)
+def dur(f): return float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",str(f)]))
+CLONE = "clone_2755560"   # cloned from the user's sample_voiceover_1.mp3
+SPEED = 0.935             # 0.85 x 1.10 (user asked 1.10x)
+FX = "aecho=0.8:0.5:40:0.12"
+lines = [l.split("|", 1) for l in (ROOT/"tools/narration_per_clip.txt").read_text().splitlines() if "|" in l]
+ids = [i for i, _ in lines]
+for n, (cid, text) in enumerate(lines):
+    last_in_scene = n + 1 < len(ids) and ids[n + 1][:3] != cid[:3]
+    room = 10 - 0.2 - (0.85 if last_in_scene else 0.3)     # leave space for the scene cross-dissolve
+    mp3 = TMP / f"{cid}.mp3"; raw = TMP / f"{cid}_raw.wav"; fin = TMP / f"{cid}.wav"
+    if not mp3.exists() or mp3.stat().st_size == 0:
+        tts(text, CLONE, SPEED, mp3)
+    run("ffmpeg","-y","-i",str(mp3),"-af",f"silenceremove=start_periods=1:start_threshold=-50dB,areverse,silenceremove=start_periods=1:start_threshold=-50dB,areverse,{FX}","-ar","44100","-ac","2",str(raw))
+    d = dur(raw); tempo = max(1.0, d / room)
+    run("ffmpeg","-y","-i",str(raw),"-af",f"atempo={tempo:.3f}",str(fin))
+    flag = "  <-- TOO LONG" if tempo > 1.12 else ""
+    print(f"{cid}: {d:.1f}s tempo {tempo:.2f} -> {d/tempo:.1f}s / room {room:.1f}s{flag}", flush=True)
+print("done")
